@@ -234,6 +234,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .pcard__city{font-size:13.5px;color:var(--muted);margin-bottom:2px}
 .pcard__price{font-size:22px;font-weight:700;color:var(--red);margin:0}
 .pcard__vnd{font-size:13px;color:var(--muted);margin:0 0 8px}
+/* 価格を伏せている物件（交渉中など）。物件情報サイトの「価格応相談」バッジと同じ黒地にそろえます */
+.pcard__price--ask{display:inline-block;font-size:14px;color:#fff;background:var(--ink);border-radius:4px;padding:4px 12px;margin:2px 0 8px}
 .pcard__spec{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin:10px 0}
 .pcard__spec div{min-width:0}
 .pcard__spec dt{font-size:11.5px;color:var(--muted)}

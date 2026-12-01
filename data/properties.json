@@ -1,5 +1,55 @@
 [
   {
+    "id": "matsusaka-otsu",
+    "published": true,
+    "type": "house",
+    "tags": [],
+    "city": {
+      "ja": "三重県松阪市",
+      "vi": "Thành phố Matsusaka, tỉnh Mie",
+      "en": "Matsusaka City, Mie"
+    },
+    "area": "mie",
+    "price": null,
+    "priceOnRequest": true,
+    "externalUrl": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/",
+    "landArea": 207.9,
+    "buildingArea": 123.34,
+    "builtYear": 1962,
+    "layout": "",
+    "structure": {
+      "ja": "木造平屋",
+      "vi": "Nhà gỗ 1 tầng",
+      "en": "Single-story wooden house"
+    },
+    "station": {
+      "ja": "近鉄山田線「東松阪」駅 徒歩3分",
+      "vi": "Đi bộ 3 phút từ ga Higashi-Matsusaka (tuyến Kintetsu Yamada)",
+      "en": "3 min walk from Higashi-Matsusaka Station (Kintetsu Yamada Line)"
+    },
+    "yieldPercent": null,
+    "yieldBasis": "",
+    "status": {
+      "ja": "空き家（室内に残置物あり）",
+      "vi": "Nhà trống (còn đồ đạc cũ bên trong)",
+      "en": "Vacant (some items left inside)"
+    },
+    "rebuild": {
+      "ja": "要確認",
+      "vi": "Cần xác nhận",
+      "en": "To be confirmed"
+    },
+    "comment": {
+      "ja": "近鉄「東松阪」駅から歩いて3分の平屋です。写真と詳しい情報は、物件情報のページでご覧いただけます。",
+      "vi": "Nhà trệt cách ga Higashi-Matsusaka 3 phút đi bộ. Xem ảnh và thông tin chi tiết tại trang thông tin bất động sản.",
+      "en": "A single-story house a 3-minute walk from Higashi-Matsusaka Station. Photos and full details are on the property information page."
+    },
+    "photos": ["01.jpg"],
+    "mapQuery": "三重県松阪市大津町",
+    "videoTalk": "",
+    "videoVisit": ""
+  },
+  {
     "id": "sample-01",
     "sample": true,
     "published": true,

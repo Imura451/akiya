@@ -77,6 +77,6 @@
     "staffHousing"
   ],
   "tagsNote": "用途の印の並び順。物件の tags に書きます（複数可）。見出しの文字は lang の props.tags にあります",
-  "showSamples": true,
+  "showSamples": false,
   "showSamplesNote": "サンプル（架空の物件）を表示するかどうか。本番の物件を載せたら false にしてください"
 }

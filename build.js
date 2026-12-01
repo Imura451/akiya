@@ -376,17 +376,22 @@ function main() {
       sampleBadge: t.common.sampleBadge,
       noPhoto: t.props.noPhoto,
       labels: t.props.labels,
-      href: root + L + '/p/' + p.id + '.html',
+      /* externalUrl がある物件は、詳しいページを別のサイト（物件情報サイト）に置いています。
+         カードからそこへ飛ばし、このサイトでは詳細ページを作りません */
+      href: p.externalUrl ? p.externalUrl : root + L + '/p/' + p.id + '.html',
+      external: !!p.externalUrl,
       area: p.area || '',
       type: p.type || '',
       typeLabel: (t.props.types || {})[p.type] || '',
       tagsAttr: (p.tags || []).join(','),
       tagList: (p.tags || []).map(g => ({ key: g, label: (t.props.tags || {})[g] || g })),
-      price: p.price || 0,
+      price: p.priceOnRequest ? '' : (p.price || 0),
       yieldPercent: p.yieldPercent || 0,
       city: loc(p.city, L),
-      priceText: fmtPrice(p.price, L, t),
-      vndText: fmtVnd(p.price, rate, L, t),
+      /* priceOnRequest が true の物件（交渉中など）は、価格を伏せて「価格応相談」と出します */
+      priceOnRequest: !!p.priceOnRequest,
+      priceText: p.priceOnRequest ? (t.props.priceOnRequest || '') : fmtPrice(p.price, L, t),
+      vndText: p.priceOnRequest ? '' : fmtVnd(p.price, rate, L, t),
       landText: fmtArea(p.landArea, L, t),
       buildingText: fmtArea(p.buildingArea, L, t),
       builtText: fmtBuilt(p.builtYear, L),
@@ -459,6 +464,7 @@ function main() {
 
     /* ---- 物件の詳細 ---- */
     for (const p of props) {
+      if (p.externalUrl) continue;   // 詳しいページは物件情報サイトにあるので、ここでは作りません
       const root = '../../';
       const file = 'p/' + p.id + '.html';
       const canonical = siteUrl + L + '/' + file;

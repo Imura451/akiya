@@ -62,7 +62,10 @@
       if (sel.tag && (',' + c.getAttribute('data-tags') + ',').indexOf(',' + sel.tag + ',') < 0) return false;
       if (sel.price) {
         /* 価格帯の区切りは、ボタンに書いてある金額（data/settings.json の priceBands）を使います */
-        var p = Number(c.getAttribute('data-price'));
+        /* 価格を伏せている物件（価格応相談）は data-price が空です。価格帯を選んだときは出しません */
+        var raw = c.getAttribute('data-price');
+        if (raw === '' || raw === null) return false;
+        var p = Number(raw);
         if (p < sel.price.min) return false;
         if (sel.price.max !== null && p > sel.price.max) return false;
       }

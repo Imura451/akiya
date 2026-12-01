@@ -1,5 +1,5 @@
 <!-- 物件カード。トップと物件一覧で共用します -->
-<a class="pcard" href="{{href}}"
+<a class="pcard" href="{{href}}"{{#external}} target="_blank" rel="noopener"{{/external}}
    data-area="{{area}}" data-type="{{type}}" data-tags="{{tagsAttr}}"
    data-price="{{price}}" data-yield="{{yieldPercent}}">
   <div class="pcard__ph">
@@ -14,7 +14,7 @@
       {{#tagList}}<span class="ptag">{{label}}</span>{{/tagList}}
     </p>
     <p class="pcard__city">{{city}}</p>
-    <p class="pcard__price">{{priceText}}</p>
+    <p class="pcard__price{{#priceOnRequest}} pcard__price--ask{{/priceOnRequest}}">{{priceText}}</p>
     {{#vndText}}<p class="pcard__vnd">{{vndText}}</p>{{/vndText}}
     <dl class="pcard__spec">
       {{#landText}}<div><dt>{{labels.land}}</dt><dd>{{landText}}</dd></div>{{/landText}}

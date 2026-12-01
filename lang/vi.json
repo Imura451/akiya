@@ -290,6 +290,7 @@
     "empty": "Không có nhà phù hợp. Vui lòng thay đổi điều kiện lọc.",
     "none": "Hiện chưa có nhà để giới thiệu. Hãy cho chúng tôi biết mong muốn của bạn, chúng tôi sẽ tìm giúp.",
     "noPhoto": "Ảnh đang được chuẩn bị",
+    "priceOnRequest": "Giá thương lượng",
     "labels": {
       "type": "Loại hình",
       "city": "Địa chỉ",
