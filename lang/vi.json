@@ -291,6 +291,8 @@
     "none": "Hiện chưa có nhà để giới thiệu. Hãy cho chúng tôi biết mong muốn của bạn, chúng tôi sẽ tìm giúp.",
     "noPhoto": "Ảnh đang được chuẩn bị",
     "priceOnRequest": "Giá thương lượng",
+    "cardCta": "Xem ảnh và thông tin chi tiết",
+    "photoCount": "{n} ảnh",
     "labels": {
       "type": "Loại hình",
       "city": "Địa chỉ",

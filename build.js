@@ -412,6 +412,13 @@ function main() {
       visited: !!p.videoVisit,
       badgeVisited: t.props.badgeVisited,
       cover: (p.photos && p.photos[0]) ? root + 'assets/properties/' + p.id + '/' + p.photos[0] : '',
+      /* カードの「詳しく見る」の帯と、写真の枚数の札。
+         写真が別サイトにある物件は photoCount に枚数を書きます。2枚以上のときだけ札を出します */
+      cardCta: t.props.cardCta || '',
+      photoCountText: (() => {
+        const n = p.photoCount || (p.photos || []).length;
+        return n >= 2 ? (t.props.photoCount || '{n}').replace('{n}', n) : '';
+      })(),
       photos: {
         length: (p.photos || []).length,
         list: (p.photos || []).map((f, i) => ({ src: root + 'assets/properties/' + p.id + '/' + f, alt: `${loc(p.city, L)} ${i + 1}` }))

@@ -6,6 +6,7 @@
     {{#cover}}<img src="{{cover}}" alt="" loading="lazy">{{/cover}}
     {{^cover}}<div class="noimg"><span>{{noPhoto}}</span></div>{{/cover}}
     {{#sample}}<span class="badge badge--sample">{{sampleBadge}}</span>{{/sample}}
+    {{#photoCountText}}<span class="pcard__count">{{photoCountText}}</span>{{/photoCountText}}
   </div>
   <div class="pcard__b">
     <p class="pcard__meta">
@@ -24,4 +25,5 @@
     </dl>
     <p class="pcard__station">{{station}}</p>
   </div>
+  {{#cardCta}}<span class="pcard__cta">{{cardCta}}<span class="pcard__arrow" aria-hidden="true">→</span></span>{{/cardCta}}
 </a>

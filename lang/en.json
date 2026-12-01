@@ -291,6 +291,8 @@
     "none": "There are no properties to show right now. Tell us what you are looking for and we will search for you.",
     "noPhoto": "Photos coming soon",
     "priceOnRequest": "Price on request",
+    "cardCta": "See photos and full details",
+    "photoCount": "{n} photos",
     "labels": {
       "type": "Type",
       "city": "Location",

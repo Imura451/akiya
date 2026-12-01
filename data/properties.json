@@ -45,6 +45,7 @@
       "en": "A single-story house a 3-minute walk from Higashi-Matsusaka Station. Photos and full details are on the property information page."
     },
     "photos": ["01.jpg"],
+    "photoCount": 10,
     "mapQuery": "三重県松阪市大津町",
     "videoTalk": "",
     "videoVisit": ""

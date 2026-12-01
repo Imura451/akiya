@@ -241,6 +241,18 @@ ul,ol{margin:0;padding:0;list-style:none}
 .pcard__spec dt{font-size:11.5px;color:var(--muted)}
 .pcard__spec dd{margin:0;font-size:14px;font-weight:700}
 .pcard__station{font-size:13px;color:var(--muted);margin:0}
+/* 押せば中が見られることを伝える帯と、写真の枚数の札 */
+.pcard__b{flex:1}
+.pcard__cta{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;
+  font-size:14.5px;font-weight:700;padding:12px 16px}
+.pcard__arrow{transition:transform .2s}
+.pcard:hover .pcard__cta{background:#B8050F}
+.pcard:hover .pcard__arrow{transform:translateX(4px)}
+.pcard__ph{overflow:hidden}
+.pcard__ph img{transition:transform .4s}
+.pcard:hover .pcard__ph img{transform:scale(1.04)}
+.pcard__count{position:absolute;right:10px;top:10px;background:rgba(26,26,26,.82);color:#fff;
+  font-size:12.5px;font-weight:700;border-radius:4px;padding:4px 10px}
 .hl{color:var(--red)}
 .badge{position:absolute;left:10px;top:10px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
 .badge--sample{background:var(--ink);color:#fff;border:1px solid var(--ink)}
