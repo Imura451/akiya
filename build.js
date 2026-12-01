@@ -31,6 +31,13 @@ const SRC_DIR = path.join(ROOT, 'src');
 const ASSET_DIR = path.join(ROOT, 'assets');
 const DOCS = path.join(ROOT, 'docs');
 
+/* 見た目（style.css）と動き（main.js）の版。中身が変わると値も変わるので、
+   URLの後ろに ?v=… を付けておけば、見る人のブラウザが古いファイルを使い続けずに済みます */
+const ASSET_VER = require('crypto').createHash('md5')
+  .update(fs.readFileSync(path.join(SRC_DIR, 'assets', 'style.css')))
+  .update(fs.readFileSync(path.join(SRC_DIR, 'assets', 'main.js')))
+  .digest('hex').slice(0, 8);
+
 /* 言語。先頭がいちばん優先されます（ベトナム語が基本） */
 const LANGS = ['vi', 'ja', 'en'];
 
@@ -344,7 +351,7 @@ function main() {
       const mlist = [['zalo', 'Zalo'], ['messenger', 'Messenger'], ['whatsapp', 'WhatsApp'], ['line', 'LINE']]
         .filter(([k]) => m[k]).map(([key, label]) => ({ key, label, url: m[key] }));
       return Object.assign({
-        t, lang: L, root, pageKey, siteUrl, canonical,
+        t, lang: L, root, pageKey, siteUrl, canonical, assetVer: ASSET_VER,
         alternates: LANGS.map(code => ({ hreflang: code, href: siteUrl + code + '/' + fileForLang.replace(/index\.html$/, '') })),
         ogImage: siteUrl + 'assets/ogp-' + L + '.png',
         company: settings.company,
@@ -497,7 +504,7 @@ function main() {
   {
     const L = LANGS[0], t = T[L];
     const data = Object.assign(
-      { t, lang: L, root: basePath, pageKey: '404', siteUrl, canonical: siteUrl,
+      { t, lang: L, root: basePath, pageKey: '404', siteUrl, canonical: siteUrl, assetVer: ASSET_VER,
         alternates: [], ogImage: siteUrl + 'assets/ogp-' + L + '.png', noindex: true,
         pageTitle: `${t.notFound.title}${t.meta.titleSep}${t.meta.siteName}`, pageDesc: t.notFound.text,
         company: settings.company, address: settings.company.addressEn, zipShown: '', telShown: settings.company.telIntl,
