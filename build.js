@@ -378,7 +378,8 @@ function main() {
       labels: t.props.labels,
       /* externalUrl がある物件は、詳しいページを別のサイト（物件情報サイト）に置いています。
          カードからそこへ飛ばし、このサイトでは詳細ページを作りません */
-      href: p.externalUrl ? p.externalUrl : root + L + '/p/' + p.id + '.html',
+      /* externalUrl は1つのURLでも、言語ごと（{"ja":…, "vi":…, "en":…}）でも書けます */
+      href: p.externalUrl ? loc(p.externalUrl, L) : root + L + '/p/' + p.id + '.html',
       external: !!p.externalUrl,
       area: p.area || '',
       type: p.type || '',

@@ -12,7 +12,11 @@
     "area": "mie",
     "price": null,
     "priceOnRequest": true,
-    "externalUrl": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/",
+    "externalUrl": {
+      "ja": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/",
+      "vi": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/",
+      "en": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/en/"
+    },
     "landArea": 207.9,
     "buildingArea": 123.34,
     "builtYear": 1962,
