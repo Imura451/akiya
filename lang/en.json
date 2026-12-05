@@ -17,7 +17,7 @@
     "properties": "Investment properties in Japan: older detached houses, plus condominiums, land, shops, warehouses and offices. Filter by type, area, price and yield.",
     "about": "Meet Imura and Huong. Caretakers you can see will look after your house in Japan.",
     "contact": "Consultation in Vietnamese, Japanese or English. Free of charge.",
-    "vhouse": "Demolish an old house and build a \"Vietnam House\", modelled on Vietnamese prefab houses, then sell or rent it. The rebuild plan proposed by The Akiya Caretaker, and our role at each step."
+    "vhouse": "Demolish an old house and build a \"Vietnam House\", a new prefab house manufactured in Vietnam, then sell or rent it. The rebuild plan proposed by The Akiya Caretaker, and our role at each step."
   },
   "nav": {
     "home": "Home",
@@ -249,7 +249,7 @@
     "name": "Vietnam House",
     "eyebrow": "Rebuild plan",
     "title": "Rebuild an old house as a Vietnam House.",
-    "lead": "When an old house would be costly to repair, clear the land and build again. We build a \"Vietnam House\", modelled on the prefab houses common in Vietnam. You can then sell the land and house together, or rent it out for income.",
+    "lead": "When an old house would be costly to repair, clear the land and build again. We build a \"Vietnam House\", a new prefab house manufactured in Vietnam. You can then sell the land and house together, or rent it out for income.",
     "flowTitle": "From old house to Vietnam House",
     "flowLead": "From buying the house to selling or renting it. At every step, we act for you in Japan.",
     "roleLabel": "Our role",
@@ -275,7 +275,7 @@
       {
         "no": "04",
         "title": "Build the Vietnam House",
-        "sub": "A prefab house",
+        "sub": "A new prefab house made in Vietnam",
         "role": "Before building, we confirm with an architect and the local government that the plan meets Japanese law. We also report on progress."
       },
       {
@@ -300,7 +300,7 @@
       {
         "no": "02",
         "title": "A house you can picture",
-        "text": "It is modelled on the prefab houses (nhà lắp ghép) common in Vietnam, so from Vietnam you can easily picture the finished house."
+        "text": "It is a new prefab house (nhà lắp ghép) manufactured in Vietnam. From Vietnam, it is a familiar kind of house, so you can easily picture the finished result."
       },
       {
         "no": "03",
@@ -351,7 +351,7 @@
       },
       {
         "name": "Material standards",
-        "text": "Materials made overseas must be checked against Japanese standards."
+        "text": "Because the house is manufactured in Vietnam and built in Japan, its materials and components must be checked against Japanese standards."
       },
       {
         "name": "Demolition conditions",
@@ -391,7 +391,7 @@
     ],
     "costNote": "Amounts vary widely with the land, the size of the house and the scale of demolition. We give you an individual quote after consultation.",
     "svcTitle": "Rebuild proposal (Vietnam House)",
-    "svcText": "We propose the whole process: demolishing the old house, building a \"Vietnam House\" modelled on Vietnamese prefab houses, and selling or renting it."
+    "svcText": "We propose the whole process: demolishing the old house, building a \"Vietnam House\", a new prefab house manufactured in Vietnam, and selling or renting it."
   },
   "props": {
     "title": "Properties",

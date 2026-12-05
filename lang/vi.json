@@ -17,7 +17,7 @@
     "properties": "Danh sách bất động sản đầu tư tại Nhật Bản. Ngoài nhà cũ, chúng tôi còn có căn hộ, đất, mặt bằng kinh doanh, nhà kho và văn phòng. Có thể lọc theo loại hình, khu vực, giá và lợi suất.",
     "about": "Giới thiệu người vận hành: Imura và Huong. Người quản lý có thể nhìn thấy mặt sẽ trông coi ngôi nhà của bạn tại Nhật Bản.",
     "contact": "Tư vấn bằng tiếng Việt, tiếng Nhật và tiếng Anh. Tư vấn miễn phí.",
-    "vhouse": "Phá dỡ nhà cũ, xây \"Vietnam House\" theo mẫu nhà lắp ghép của Việt Nam, rồi bán hoặc cho thuê. Phương án xây lại do Người Quản Lý Nhà đề xuất, cùng vai trò của chúng tôi ở từng bước."
+    "vhouse": "Phá dỡ nhà cũ, xây \"Vietnam House\" – nhà lắp ghép mới được sản xuất tại Việt Nam, rồi bán hoặc cho thuê. Phương án xây lại do Người Quản Lý Nhà đề xuất, cùng vai trò của chúng tôi ở từng bước."
   },
   "nav": {
     "home": "Trang chủ",
@@ -249,7 +249,7 @@
     "name": "Vietnam House",
     "eyebrow": "Phương án xây lại",
     "title": "Xây lại nhà cũ thành Vietnam House.",
-    "lead": "Nhà cũ mà sửa thì tốn kém, vậy hãy phá dỡ và xây lại. Chúng tôi xây \"Vietnam House\" theo mẫu nhà lắp ghép thường thấy ở Việt Nam. Sau đó, bạn có thể bán cả đất và nhà, hoặc cho thuê để nhận tiền thuê.",
+    "lead": "Nhà cũ mà sửa thì tốn kém, vậy hãy phá dỡ và xây lại. Chúng tôi xây \"Vietnam House\" – nhà lắp ghép mới được sản xuất tại Việt Nam. Sau đó, bạn có thể bán cả đất và nhà, hoặc cho thuê để nhận tiền thuê.",
     "flowTitle": "Quy trình xây lại nhà cũ thành Vietnam House",
     "flowLead": "Từ lúc mua nhà đến khi bán hoặc cho thuê. Ở mỗi bước, chúng tôi đều làm việc thay bạn tại Nhật Bản.",
     "roleLabel": "Vai trò của chúng tôi",
@@ -275,7 +275,7 @@
       {
         "no": "04",
         "title": "Xây Vietnam House",
-        "sub": "Nhà lắp ghép",
+        "sub": "Nhà lắp ghép mới sản xuất tại Việt Nam",
         "role": "Trước khi xây, chúng tôi cùng kiến trúc sư và chính quyền địa phương xác nhận ngôi nhà có phù hợp với luật Nhật Bản không. Chúng tôi cũng báo cáo tiến độ thi công."
       },
       {
@@ -300,7 +300,7 @@
       {
         "no": "02",
         "title": "Ngôi nhà dễ hình dung",
-        "text": "Chúng tôi lấy mẫu từ nhà lắp ghép thường thấy ở Việt Nam. Với bạn ở Việt Nam, đây là ngôi nhà dễ hình dung khi hoàn thành."
+        "text": "Đây là nhà lắp ghép mới được sản xuất tại Việt Nam. Với bạn ở Việt Nam, đây là ngôi nhà quen thuộc và dễ hình dung khi hoàn thành."
       },
       {
         "no": "03",
@@ -351,7 +351,7 @@
       },
       {
         "name": "Tiêu chuẩn vật liệu",
-        "text": "Nếu dùng vật liệu sản xuất ở nước ngoài, cần kiểm tra xem có đạt tiêu chuẩn của Nhật Bản không."
+        "text": "Vì dùng nhà được sản xuất tại Việt Nam để xây ở Nhật Bản, cần kiểm tra xem vật liệu và cấu kiện có đạt tiêu chuẩn của Nhật Bản không."
       },
       {
         "name": "Điều kiện phá dỡ",
@@ -391,7 +391,7 @@
     ],
     "costNote": "Số tiền thay đổi nhiều tùy điều kiện đất, kích thước nhà và quy mô phá dỡ. Sau khi trao đổi, chúng tôi sẽ báo giá riêng cho từng trường hợp.",
     "svcTitle": "Đề xuất xây lại (Vietnam House)",
-    "svcText": "Chúng tôi đề xuất toàn bộ quy trình: phá dỡ nhà cũ, xây \"Vietnam House\" theo mẫu nhà lắp ghép của Việt Nam, rồi bán hoặc cho thuê."
+    "svcText": "Chúng tôi đề xuất toàn bộ quy trình: phá dỡ nhà cũ, xây \"Vietnam House\" – nhà lắp ghép mới được sản xuất tại Việt Nam, rồi bán hoặc cho thuê."
   },
   "props": {
     "title": "Thông tin nhà",
