@@ -11,8 +11,8 @@
       "en": "Suzuka City, Mie"
     },
     "area": "mie",
-    "price": null,
-    "priceOnRequest": true,
+    "price": 280000,
+    "priceOnRequest": false,
     "externalUrl": {
       "ja": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/suzuka-jike/",
       "vi": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/suzuka-jike/",
@@ -69,8 +69,8 @@
       "en": "Matsusaka City, Mie"
     },
     "area": "mie",
-    "price": null,
-    "priceOnRequest": true,
+    "price": 100000,
+    "priceOnRequest": false,
     "externalUrl": {
       "ja": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/",
       "vi": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/",
