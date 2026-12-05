@@ -246,6 +246,29 @@
   "props": {
     "title": "Thông tin nhà",
     "lead": "Bất động sản đầu tư tại Nhật Bản. Ngoài nhà cũ, chúng tôi còn có căn hộ, đất, mặt bằng kinh doanh, nhà kho và văn phòng.",
+    "gradeTitle": "Tìm theo 3 nhóm",
+    "gradeLead": "Chúng tôi chia nhà cũ thành 3 nhóm theo tình trạng ngôi nhà và cách sử dụng.",
+    "gradeAll": "Xem tất cả các nhóm",
+    "grades": {
+      "neo": {
+        "name": "Neokiya",
+        "read": "",
+        "tag": "An tâm",
+        "desc": "Nhà còn tốt, sở hữu an tâm. Giá cao hơn so với hai nhóm còn lại."
+      },
+      "easy": {
+        "name": "Easykiya",
+        "read": "",
+        "tag": "Dễ cho thuê",
+        "desc": "Có thể cho thuê ngay mà không cần sửa chữa lớn."
+      },
+      "re": {
+        "name": "Rekiya",
+        "read": "",
+        "tag": "Tiềm năng",
+        "desc": "Giá trị có thể tăng mạnh nhờ cải tạo hoặc xây lại. Giá dễ tiếp cận nhất trong 3 nhóm."
+      }
+    },
     "filterArea": "Khu vực",
     "filterPrice": "Giá",
     "filterYield": "Lợi suất",

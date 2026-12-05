@@ -54,9 +54,10 @@
     var hits = document.getElementById('hits');
     var empty = document.getElementById('pempty');
     /* いま選んでいる条件。空文字は「すべて」 */
-    var sel = { area: '', type: '', tag: '', price: null, yield: '' };
+    var sel = { grade: '', area: '', type: '', tag: '', price: null, yield: '' };
 
     function match(c) {
+      if (sel.grade && c.getAttribute('data-grade') !== sel.grade) return false;
       if (sel.area && c.getAttribute('data-area') !== sel.area) return false;
       if (sel.type && c.getAttribute('data-type') !== sel.type) return false;
       if (sel.tag && (',' + c.getAttribute('data-tags') + ',').indexOf(',' + sel.tag + ',') < 0) return false;
@@ -82,23 +83,46 @@
       if (hits) hits.textContent = n;
       if (empty) empty.hidden = n !== 0;
     }
-    Array.prototype.forEach.call(document.querySelectorAll('.frow'), function (row) {
+    /* ボタンを選んだ状態にして、条件に反映します */
+    function choose(row, b) {
       var g = row.getAttribute('data-group');
+      Array.prototype.forEach.call(row.querySelectorAll('[data-v]'), function (x) {
+        x.classList.remove('is-on');
+        if (x.hasAttribute('aria-selected')) x.setAttribute('aria-selected', 'false');
+      });
+      b.classList.add('is-on');
+      if (b.hasAttribute('aria-selected')) b.setAttribute('aria-selected', 'true');
+      var v = b.getAttribute('data-v') || '';
+      if (g === 'price') {
+        var mx = b.getAttribute('data-max');
+        sel.price = v ? { min: Number(b.getAttribute('data-min') || 0), max: mx === '' || mx === null ? null : Number(mx) } : null;
+      } else {
+        sel[g] = v;
+      }
+    }
+    /* 絞り込みの行と、3つの区分のタブ */
+    Array.prototype.forEach.call(document.querySelectorAll('.frow, .gtabs'), function (row) {
       row.addEventListener('click', function (e) {
-        var b = e.target.closest ? e.target.closest('.pill') : null;
-        if (!b) return;
-        Array.prototype.forEach.call(row.querySelectorAll('.pill'), function (x) { x.classList.remove('is-on'); });
-        b.classList.add('is-on');
-        var v = b.getAttribute('data-v') || '';
-        if (g === 'price') {
-          var mx = b.getAttribute('data-max');
-          sel.price = v ? { min: Number(b.getAttribute('data-min') || 0), max: mx === '' || mx === null ? null : Number(mx) } : null;
-        } else {
-          sel[g] = v;
+        var b = e.target.closest ? e.target.closest('[data-v]') : null;
+        if (!b || !row.contains(b)) return;
+        choose(row, b);
+        /* 区分を選んだら、URLの最後を #neo などにします。そのURLを送れば、同じ区分が開きます */
+        if (row.getAttribute('data-group') === 'grade' && window.history && history.replaceState) {
+          history.replaceState(null, '', location.pathname + location.search + (sel.grade ? '#' + sel.grade : ''));
         }
         apply();
       });
     });
+    /* #neo #easy #re 付きのURLで来たら、その区分を開きます */
+    var gtabs = document.querySelector('.gtabs');
+    function fromHash() {
+      if (!gtabs) return;
+      var h = (location.hash || '').replace('#', '');
+      var b = gtabs.querySelector('[data-v="' + (/^(neo|easy|re)$/.test(h) ? h : '') + '"]');
+      if (b) { choose(gtabs, b); apply(); }
+    }
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
   }
 
   /* ------------------------------------------------------------------

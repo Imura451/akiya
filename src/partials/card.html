@@ -1,12 +1,13 @@
 <!-- 物件カード。トップと物件一覧で共用します -->
 <a class="pcard" href="{{href}}"{{#external}} target="_blank" rel="noopener"{{/external}}
-   data-area="{{area}}" data-type="{{type}}" data-tags="{{tagsAttr}}"
+   data-grade="{{grade}}" data-area="{{area}}" data-type="{{type}}" data-tags="{{tagsAttr}}"
    data-price="{{price}}" data-yield="{{yieldPercent}}">
   <div class="pcard__ph">
     {{#cover}}<img src="{{cover}}" alt="" loading="lazy">{{/cover}}
     {{^cover}}<div class="noimg"><span>{{noPhoto}}</span></div>{{/cover}}
     {{#sample}}<span class="badge badge--sample">{{sampleBadge}}</span>{{/sample}}
     {{#photoCountText}}<span class="pcard__count">{{photoCountText}}</span>{{/photoCountText}}
+    {{#gradeName}}<span class="pgrade pgrade--{{grade}}">{{gradeName}}</span>{{/gradeName}}
   </div>
   <div class="pcard__b">
     <p class="pcard__meta">

@@ -246,6 +246,29 @@
   "props": {
     "title": "Properties",
     "lead": "Investment properties in Japan. Besides older detached houses, we also handle condominiums, land, shops, warehouses and offices.",
+    "gradeTitle": "Browse by 3 categories",
+    "gradeLead": "We sort older detached houses into three categories by the condition of the building and how it can be used.",
+    "gradeAll": "See all categories",
+    "grades": {
+      "neo": {
+        "name": "Neokiya",
+        "read": "",
+        "tag": "Peace of mind",
+        "desc": "In good condition and worry-free to own. Priced higher than the other two categories."
+      },
+      "easy": {
+        "name": "Easykiya",
+        "read": "",
+        "tag": "Rent as-is",
+        "desc": "Can be rented out as it is, without major work."
+      },
+      "re": {
+        "name": "Rekiya",
+        "read": "",
+        "tag": "Upside potential",
+        "desc": "Value can grow substantially through renovation or rebuilding. The most affordable of the three categories."
+      }
+    },
     "filterArea": "Area",
     "filterPrice": "Price",
     "filterYield": "Yield",

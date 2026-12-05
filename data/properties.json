@@ -1,7 +1,66 @@
 [
   {
+    "id": "suzuka-jike",
+    "published": true,
+    "grade": "re",
+    "type": "house",
+    "tags": [],
+    "city": {
+      "ja": "三重県鈴鹿市",
+      "vi": "Thành phố Suzuka, tỉnh Mie",
+      "en": "Suzuka City, Mie"
+    },
+    "area": "mie",
+    "price": null,
+    "priceOnRequest": true,
+    "externalUrl": {
+      "ja": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/suzuka-jike/",
+      "vi": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/suzuka-jike/",
+      "en": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/suzuka-jike/en/"
+    },
+    "landArea": 134.38,
+    "buildingArea": 43.8,
+    "builtYear": null,
+    "layout": "",
+    "structure": {
+      "ja": "木造平屋（築年不明）",
+      "vi": "Nhà gỗ 1 tầng (không rõ năm xây)",
+      "en": "Single-story wooden house (year built unknown)"
+    },
+    "station": {
+      "ja": "近鉄名古屋線「鼓ヶ浦」駅 徒歩7分",
+      "vi": "Đi bộ 7 phút từ ga Tsuzumigaura (tuyến Kintetsu Nagoya)",
+      "en": "7 min walk from Tsuzumigaura Station (Kintetsu Nagoya Line)"
+    },
+    "yieldPercent": null,
+    "yieldBasis": "",
+    "status": {
+      "ja": "空き家（24年間空き家。雨漏り・傾きあり）",
+      "vi": "Nhà trống (bỏ trống 24 năm, có dột và nghiêng)",
+      "en": "Vacant (empty for 24 years; roof leaks and tilting)"
+    },
+    "rebuild": {
+      "ja": "要確認（接道は調査中）",
+      "vi": "Cần xác nhận (đang kiểm tra tiếp giáp đường)",
+      "en": "To be confirmed (road access under investigation)"
+    },
+    "comment": {
+      "ja": "手を入れる、または建て替える前提の家です。傷んでいるところは、物件情報のページにすべて書いています。",
+      "vi": "Ngôi nhà cần cải tạo hoặc xây lại. Mọi điểm hư hỏng đều được ghi rõ trên trang thông tin bất động sản.",
+      "en": "A house to renovate or rebuild. Every known defect is listed on the property information page."
+    },
+    "photos": [
+      "01.jpg"
+    ],
+    "photoCount": 10,
+    "mapQuery": "三重県鈴鹿市寺家",
+    "videoTalk": "",
+    "videoVisit": ""
+  },
+  {
     "id": "matsusaka-otsu",
     "published": true,
+    "grade": "easy",
     "type": "house",
     "tags": [],
     "city": {
@@ -48,7 +107,9 @@
       "vi": "Nhà trệt cách ga Higashi-Matsusaka 3 phút đi bộ. Xem ảnh và thông tin chi tiết tại trang thông tin bất động sản.",
       "en": "A single-story house a 3-minute walk from Higashi-Matsusaka Station. Photos and full details are on the property information page."
     },
-    "photos": ["01.jpg"],
+    "photos": [
+      "01.jpg"
+    ],
     "photoCount": 10,
     "mapQuery": "三重県松阪市大津町",
     "videoTalk": "",
@@ -58,6 +119,7 @@
     "id": "sample-01",
     "sample": true,
     "published": true,
+    "grade": "easy",
     "type": "house",
     "tags": [],
     "city": {
@@ -111,6 +173,7 @@
     "id": "sample-02",
     "sample": true,
     "published": true,
+    "grade": "easy",
     "type": "house",
     "tags": [
       "staffHousing"
@@ -122,7 +185,7 @@
     },
     "area": "aichi",
     "price": 2500000,
-    "landArea": 98.0,
+    "landArea": 98,
     "buildingArea": 72.4,
     "builtYear": 1972,
     "layout": "3DK",
@@ -136,7 +199,7 @@
       "vi": "Đi bộ 20 phút từ ga Otagawa (tuyến Meitetsu Tokoname)",
       "en": "20 min walk from Otagawa Station (Meitetsu Tokoname Line)"
     },
-    "yieldPercent": 12.0,
+    "yieldPercent": 12,
     "yieldBasis": {
       "ja": "想定家賃 月2.5万円で、満室の場合の表面利回り",
       "vi": "Lợi suất gộp khi cho thuê với giá dự kiến 25.000 yên/tháng",
@@ -166,6 +229,7 @@
     "id": "sample-03",
     "sample": true,
     "published": true,
+    "grade": "neo",
     "type": "house",
     "tags": [],
     "city": {
@@ -228,7 +292,7 @@
     },
     "area": "aichi",
     "price": 12000000,
-    "landArea": 230.0,
+    "landArea": 230,
     "buildingArea": null,
     "builtYear": null,
     "layout": "",

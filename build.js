@@ -295,7 +295,11 @@ function main() {
   /* 種別と用途の確認。決めた言葉以外が書いてあったら知らせます */
   const TYPES = settings.types || [];
   const TAGS = settings.tags || [];
+  /* 3つの区分。この順で一覧のタブに並びます */
+  const GRADES = ['neo', 'easy', 're'];
   for (const p of props) {
+    if (p.grade && GRADES.indexOf(p.grade) < 0) warn(`${p.id}: 区分「${p.grade}」は決めた言葉にありません。${GRADES.join(' / ')} のどれかにしてください`);
+    if (!p.grade && !p.sample) warn(`${p.id}: 区分（grade）がありません。neo（Neokiya）/ easy（Easykiya）/ re（Rekiya）のどれかを書いてください`);
     if (!p.type) warn(`${p.id}: 種別（type）がありません。${TYPES.join(' / ')} のどれかを書いてください`);
     else if (TYPES.indexOf(p.type) < 0) warn(`${p.id}: 種別「${p.type}」は決めた言葉にありません。${TYPES.join(' / ')} のどれかにしてください`);
     for (const g of (p.tags || [])) {
@@ -393,6 +397,9 @@ function main() {
       typeLabel: (t.props.types || {})[p.type] || '',
       tagsAttr: (p.tags || []).join(','),
       tagList: (p.tags || []).map(g => ({ key: g, label: (t.props.tags || {})[g] || g })),
+      /* 3つの区分（neo＝Neokiya／easy＝Easykiya／re＝Rekiya）。名前は造語なので、どの言語でも同じ綴りです */
+      grade: GRADES.indexOf(p.grade) >= 0 ? p.grade : '',
+      gradeName: GRADES.indexOf(p.grade) >= 0 ? ((t.props.grades || {})[p.grade] || {}).name || '' : '',
       price: p.priceOnRequest ? '' : (p.price || 0),
       yieldPercent: p.yieldPercent || 0,
       city: loc(p.city, L),
@@ -447,6 +454,12 @@ function main() {
     const tagKeys = TAGS.filter(k => props.some(p => (p.tags || []).indexOf(k) >= 0));
     const tagOpts = { length: tagKeys.length,
                       list: tagKeys.map(k => ({ key: k, label: (t.props.tags || {})[k] || k })) };
+    /* 3つの区分のタブ。物件が0件の区分も、区分の説明として出します */
+    const gradeOpts = GRADES.map(k => {
+      const g = (t.props.grades || {})[k] || {};
+      return { key: k, name: g.name || k, read: g.read || '', tag: g.tag || '', desc: g.desc || '',
+               count: props.filter(p => p.grade === k).length };
+    });
     /* 価格帯。区切りは data/settings.json の priceBands で変えられます */
     const priceOpts = (settings.priceBands || []).map(b => ({
       key: b.key, min: b.min || 0, max: b.max === null || b.max === undefined ? '' : b.max,
@@ -465,7 +478,7 @@ function main() {
         pageDesc: t.seo[pg.key] || t.seo.home,
         latestCards: { length: Math.min(3, props.length), html: cardsHtml(props.slice(0, 3), root) },
         cards: { length: props.length, html: cardsHtml(props, root) },
-        areaOpts, typeOpts, tagOpts, priceOpts,
+        areaOpts, typeOpts, tagOpts, priceOpts, gradeOpts,
         heroTitleHtml: phraseHtml(t.home.heroTitle),
         videoTitleHtml: phraseHtml(t.home.videoTitle)
       };

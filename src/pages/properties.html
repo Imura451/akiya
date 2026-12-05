@@ -10,6 +10,25 @@
 <section class="sec sec--top0">
   <div class="wrap">
     {{#cards.length}}
+    <!-- 3つの区分のタブ。URLの最後に #neo #easy #re を付けると、その区分を開いた状態になります -->
+    <h2 class="gtabs__h">{{t.props.gradeTitle}}</h2>
+    <p class="gtabs__lead">{{t.props.gradeLead}}</p>
+    <div class="gtabs" data-group="grade" role="tablist">
+      {{#gradeOpts}}
+      <button type="button" class="gtab gtab--{{key}}" data-v="{{key}}" role="tab" aria-selected="false">
+        <span class="gtab__name">{{name}}</span>
+        {{#read}}<span class="gtab__read">{{read}}</span>{{/read}}
+        <span class="gtab__tag">{{tag}}</span>
+        <span class="gtab__desc">{{desc}}</span>
+        <span class="gtab__count">{{count}} {{t.props.hitsAfter}}</span>
+      </button>
+      {{/gradeOpts}}
+      <button type="button" class="gtab gtab--all is-on" data-v="" role="tab" aria-selected="true">
+        <span class="gtab__name">{{t.props.gradeAll}}</span>
+        <span class="gtab__count">{{cards.length}} {{t.props.hitsAfter}}</span>
+      </button>
+    </div>
+
     <!-- 絞り込み。選択肢は、いま載っている物件から自動で作られます -->
     <div class="filters" id="filters">
       {{#areaOpts.length}}
