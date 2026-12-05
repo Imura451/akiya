@@ -84,6 +84,8 @@
 
     {{^cards.length}}<p class="empty">{{t.props.none}}</p>{{/cards.length}}
 
-    {{#hasVnd}}<p class="note">※ {{t.props.vndNote}}（{{exchange.asOf}}）</p>{{/hasVnd}}
+    {{#hasVnd}}<p class="note">※ {{t.props.vndNote}}（<span data-fx-asof>{{exchange.asOf}}</span>）</p>{{/hasVnd}}
+
+    {{&fxHtml}}
   </div>
 </section>

@@ -17,7 +17,7 @@
     </p>
     <p class="pcard__city">{{city}}</p>
     <p class="pcard__price{{#priceOnRequest}} pcard__price--ask{{/priceOnRequest}}">{{priceText}}</p>
-    {{#vndText}}<p class="pcard__vnd">{{vndText}}</p>{{/vndText}}
+    {{#vndText}}<p class="pcard__vnd" data-jpy="{{price}}">{{vndText}}</p>{{/vndText}}
     <dl class="pcard__spec">
       {{#landText}}<div><dt>{{labels.land}}</dt><dd>{{landText}}</dd></div>{{/landText}}
       {{#buildingText}}<div><dt>{{labels.building}}</dt><dd>{{buildingText}}</dd></div>{{/buildingText}}

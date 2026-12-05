@@ -1,0 +1,26 @@
+<!-- 円とベトナムドンの計算機。物件一覧と「取得の流れと費用」に置いています。
+     レートは、ページを開いたときに最新の値を読み込みます（main.js の 7）。
+     読み込めないときは data/settings.json の exchange の値を使います -->
+<div class="fx" id="fx">
+  <h2 class="fx__h">{{t.fx.title}}</h2>
+  <p class="fx__lead">{{t.fx.lead}}</p>
+  <div class="fx__row">
+    <label class="fx__f">
+      <span class="fx__lb">{{t.fx.jpy}}</span>
+      <span class="fx__box"><input id="fxJpy" type="text" inputmode="numeric" autocomplete="off" aria-label="{{t.fx.jpy}}"><b>{{t.fx.jpyUnit}}</b></span>
+    </label>
+    <span class="fx__eq" aria-hidden="true">⇄</span>
+    <label class="fx__f">
+      <span class="fx__lb">{{t.fx.vnd}}</span>
+      <span class="fx__box"><input id="fxVnd" type="text" inputmode="numeric" autocomplete="off" aria-label="{{t.fx.vnd}}"><b>{{t.fx.vndUnit}}</b></span>
+    </label>
+  </div>
+  <p class="fx__words" id="fxWords" aria-live="polite"></p>
+  <div class="fx__chips">
+    <span class="fx__chipslb">{{t.fx.presetsLabel}}</span>
+    {{#t.fx.presets}}<button type="button" class="fx__chip" data-fx-preset="{{v}}">{{label}}</button>{{/t.fx.presets}}
+  </div>
+  <p class="fx__rate" id="fxRate"></p>
+  <p class="fx__src" id="fxSrc"></p>
+  <p class="fx__note">※ {{t.fx.note}}</p>
+</div>

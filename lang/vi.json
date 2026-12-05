@@ -501,6 +501,38 @@
     },
     "badgeVisited": "Đã khảo sát thực tế"
   },
+  "fx": {
+    "title": "Máy tính đổi yên Nhật và đồng Việt Nam",
+    "lead": "Nhập số tiền vào một ô, ô còn lại sẽ được tính tự động.",
+    "jpy": "Yên Nhật",
+    "vnd": "Đồng Việt Nam",
+    "jpyUnit": "yên",
+    "vndUnit": "đồng",
+    "presetsLabel": "Số tiền thường dùng",
+    "presets": [
+      {
+        "v": 300000,
+        "label": "300.000 yên"
+      },
+      {
+        "v": 1000000,
+        "label": "1 triệu yên"
+      },
+      {
+        "v": 3000000,
+        "label": "3 triệu yên"
+      },
+      {
+        "v": 10000000,
+        "label": "10 triệu yên"
+      }
+    ],
+    "rateTpl": "1 yên = {r} đồng",
+    "sourceLive": "Nguồn: {p} (cập nhật {d})",
+    "sourceFallback": "Giá trị tham khảo tại thời điểm {d} (không tải được tỷ giá mới nhất)",
+    "loading": "Đang tải tỷ giá mới nhất…",
+    "note": "Chỉ mang tính tham khảo. Khi đổi tiền hoặc chuyển tiền thực tế, số tiền sẽ thay đổi tùy theo tỷ giá và phí của ngân hàng hoặc nơi đổi tiền."
+  },
   "about": {
     "title": "Về chúng tôi",
     "lead": "Người quản lý có thể nhìn thấy mặt sẽ trông coi ngôi nhà của bạn tại Nhật Bản.",

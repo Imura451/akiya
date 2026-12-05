@@ -20,9 +20,13 @@
     "note": "提携の宅建業者の商号と免許番号を入れてください。空のあいだは「確認中」と表示します"
   },
   "exchange": {
-    "jpyToVnd": null,
-    "asOf": "",
-    "note": "1円が何ドンかを数字で入れ、asOf に日付を入れてください（例: 170 と 2026年9月）。null のあいだは、ドンでの表示を出しません"
+    "jpyToVnd": 162.25,
+    "asOf": "2026-12-05",
+    "note": "1円が何ドンかの控えの値と、その日付。ページを開いたときに下の liveUrl から最新のレートを読み込み、読めなかったときだけこの値を使います。null にすると、ドンでの表示と計算機を出しません。2026-12-05 の値は ExchangeRate-API（162.246973）を小数2桁にしたもの",
+    "liveUrl": "https://open.er-api.com/v6/latest/JPY",
+    "provider": "Rates By Exchange Rate API",
+    "providerUrl": "https://www.exchangerate-api.com",
+    "liveNote": "無料の為替データ（1日1回更新）。利用の条件として、出典「Rates By Exchange Rate API」とリンクを表示しています。liveUrl を空にすると、上の控えの値だけを使います"
   },
   "messengers": {
     "zalo": "",

@@ -501,6 +501,38 @@
     },
     "badgeVisited": "Inspected on site"
   },
+  "fx": {
+    "title": "Japanese yen ⇄ Vietnamese dong calculator",
+    "lead": "Enter an amount in either box and the other is calculated.",
+    "jpy": "Japanese yen",
+    "vnd": "Vietnamese dong",
+    "jpyUnit": "JPY",
+    "vndUnit": "VND",
+    "presetsLabel": "Common amounts",
+    "presets": [
+      {
+        "v": 300000,
+        "label": "¥300,000"
+      },
+      {
+        "v": 1000000,
+        "label": "¥1 million"
+      },
+      {
+        "v": 3000000,
+        "label": "¥3 million"
+      },
+      {
+        "v": 10000000,
+        "label": "¥10 million"
+      }
+    ],
+    "rateTpl": "¥1 = {r} VND",
+    "sourceLive": "Source: {p} (updated {d})",
+    "sourceFallback": "Reference rate as of {d} (the latest rate could not be loaded)",
+    "loading": "Loading the latest rate…",
+    "note": "For reference only. When you actually exchange or send money, the amount will vary with the rate and fees of your bank or exchange service."
+  },
   "about": {
     "title": "About us",
     "lead": "Caretakers you can see will look after your house in Japan.",

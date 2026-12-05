@@ -7,6 +7,7 @@
    4. 写真のスライド
    5. 動画（押したときだけ読み込む）
    6. 相談フォームの送信
+   7. 円とベトナムドン（最新のレートの読み込みと計算機）
 
    文言はこのファイルに書きません。ページから受け取った window.AKIYA.text を使います。
    ===================================================================== */
@@ -210,5 +211,149 @@
         .catch(function () { show(T.ng, false); })
         .finally(function () { send.disabled = false; send.textContent = T.send; });
     });
+  }
+
+  /* ------------------------------------------------------------------
+     7. 円とベトナムドン
+        ページを開いたときに最新のレート（1日1回更新の無料データ）を読み込み、
+        物件の価格の下のドン表示と、計算機の両方に使います。
+        読み込めないときは、data/settings.json の控えの値のまま表示します。
+        読み込んだレートは6時間ブラウザに覚えておき、毎回は取りに行きません
+     ------------------------------------------------------------------ */
+  var FX = A.fx;
+  if (FX && FX.rate) {
+    var FT = T.fx || {};
+    var LOC = { vi: 'vi-VN', ja: 'ja-JP', en: 'en-US' }[A.lang] || 'en-US';
+    var rate = Number(FX.rate);
+    var liveDate = null;              /* 最新のレートの更新日。null のあいだは控えの値 */
+    var fxState = 'loading';          /* loading → live か fallback */
+
+    var fnum = function (n, frac) {
+      return Number(n).toLocaleString(LOC, { minimumFractionDigits: frac || 0, maximumFractionDigits: frac || 2 });
+    };
+    var tpl = function (s, o) {
+      return String(s || '').replace(/\{(\w)\}/g, function (m, k) { return o[k] !== undefined ? o[k] : ''; });
+    };
+    var escHtml = function (s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    };
+    var fmtDate = function (d) {
+      if (!d || isNaN(d.getTime())) return '';
+      var o = { year: 'numeric', day: 'numeric', timeZone: 'Asia/Tokyo' };
+      o.month = A.lang === 'ja' ? 'long' : (A.lang === 'en' ? 'short' : '2-digit');
+      if (A.lang === 'vi') o.day = '2-digit';
+      return d.toLocaleDateString(LOC, o);
+    };
+    var asOfDate = FX.asOf ? new Date(FX.asOf + 'T00:00:00+09:00') : null;
+
+    /* 物件の価格の下に出す短い表示。build.js の fmtVnd と同じ書き方です */
+    var vndShort = function (jpy) {
+      var v = jpy * rate, pre = T.vndPrefix || '';
+      if (A.lang === 'vi') return pre + ' ' + fnum(Math.round(v / 1e6)) + ' triệu đồng';
+      if (A.lang === 'ja') return v >= 1e8 ? pre + fnum(Math.round(v / 1e7) / 10, 1) + '億ドン' : pre + fnum(Math.round(v / 1e4)) + '万ドン';
+      return pre + ' ' + fnum(Math.round(v / 1e6)) + ' million VND';
+    };
+    /* 計算機の下に出す、読みやすい言い方 */
+    var jpyWords = function (n) {
+      if (A.lang === 'ja') return n >= 1e8 ? fnum(Math.round(n / 1e6) / 100) + '億円' : (n >= 1e4 ? fnum(Math.round(n / 1e2) / 100) + '万円' : fnum(n) + '円');
+      if (A.lang === 'vi') return fnum(n) + ' yên';
+      return '¥' + fnum(n);
+    };
+    var vndWords = function (v) {
+      if (A.lang === 'ja') return v >= 1e8 ? fnum(Math.round(v / 1e6) / 100) + '億ドン' : (v >= 1e4 ? fnum(Math.round(v / 1e4)) + '万ドン' : fnum(v) + 'ドン');
+      if (A.lang === 'vi') return v >= 1e9 ? fnum(Math.round(v / 1e7) / 100) + ' tỷ đồng' : (v >= 1e6 ? fnum(Math.round(v / 1e5) / 10) + ' triệu đồng' : fnum(v) + ' đồng');
+      return v >= 1e9 ? fnum(Math.round(v / 1e7) / 100) + ' billion VND' : (v >= 1e6 ? fnum(Math.round(v / 1e5) / 10) + ' million VND' : fnum(v) + ' VND');
+    };
+
+    var inJ = document.getElementById('fxJpy');
+    var inV = document.getElementById('fxVnd');
+    var outW = document.getElementById('fxWords');
+    var outR = document.getElementById('fxRate');
+    var outS = document.getElementById('fxSrc');
+    var lastSide = 'jpy';             /* 最後に入力したほう。レートが変わったら、こちらを基準に計算し直します */
+
+    /* 数字以外（桁区切りの , や .）を取り除いて読みます */
+    var parse = function (s) { var d = String(s || '').replace(/[^0-9]/g, ''); return d ? Number(d) : 0; };
+    var fxShow = function (n) { return n ? fnum(n) : ''; };
+
+    var calc = function (from) {
+      if (!inJ || !inV) return;
+      lastSide = from;
+      var j, v;
+      if (from === 'jpy') { j = parse(inJ.value); v = Math.round(j * rate); if (document.activeElement !== inV) inV.value = fxShow(v); }
+      else { v = parse(inV.value); j = Math.round(v / rate); if (document.activeElement !== inJ) inJ.value = fxShow(j); }
+      var pre = T.vndPrefix || '';
+      var sep = A.lang === 'ja' ? ' ＝ ' : ' = ';
+      var space = A.lang === 'ja' ? '' : ' ';
+      outW.textContent = j && v ? (from === 'jpy'
+        ? jpyWords(j) + sep + pre + space + vndWords(v)
+        : vndWords(v) + sep + pre + space + jpyWords(j)) : '';
+    };
+
+    var refresh = function () {
+      /* 物件の価格の下のドン表示 */
+      Array.prototype.forEach.call(document.querySelectorAll('[data-jpy]'), function (el) {
+        var n = Number(el.getAttribute('data-jpy'));
+        if (n > 0) el.textContent = vndShort(n);
+      });
+      /* 「ドンでの金額は参考値です（日付）」の日付 */
+      Array.prototype.forEach.call(document.querySelectorAll('[data-fx-asof]'), function (el) {
+        el.textContent = fmtDate(liveDate || asOfDate) || FX.asOf;
+      });
+      if (!inJ) return;
+      outR.textContent = tpl(FT.rateTpl, { r: rate.toLocaleString(LOC, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) });
+      if (fxState === 'live') {
+        var link = FX.providerUrl
+          ? '<a href="' + escHtml(FX.providerUrl) + '" target="_blank" rel="noopener">' + escHtml(FX.provider) + '</a>'
+          : escHtml(FX.provider);
+        outS.innerHTML = tpl(escHtml(FT.sourceLive), { p: link, d: escHtml(fmtDate(liveDate)) });
+      } else if (fxState === 'fallback') {
+        outS.textContent = tpl(FT.sourceFallback, { d: fmtDate(asOfDate) || FX.asOf });
+      } else {
+        outS.textContent = FT.loading || '';
+      }
+      calc(lastSide);
+    };
+
+    if (inJ && inV) {
+      inJ.value = fxShow(1000000);
+      inJ.addEventListener('input', function () { calc('jpy'); });
+      inV.addEventListener('input', function () { calc('vnd'); });
+      /* 入力を終えたら、桁区切りを付けて見やすくします */
+      inJ.addEventListener('blur', function () { inJ.value = fxShow(parse(inJ.value)); });
+      inV.addEventListener('blur', function () { inV.value = fxShow(parse(inV.value)); });
+      inJ.addEventListener('change', function () { inJ.value = fxShow(parse(inJ.value)); });
+      inV.addEventListener('change', function () { inV.value = fxShow(parse(inV.value)); });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-fx-preset]'), function (b) {
+        b.addEventListener('click', function () { inJ.value = fxShow(Number(b.getAttribute('data-fx-preset'))); calc('jpy'); });
+      });
+    }
+
+    var useLive = function (r, unixTime) {
+      rate = r; liveDate = new Date(unixTime * 1000); fxState = 'live'; refresh();
+    };
+    var fallback = function () { if (fxState !== 'live') { fxState = 'fallback'; refresh(); } };
+
+    refresh();
+
+    var CK = 'akiya-fx', cached = null;
+    try { cached = JSON.parse(window.localStorage.getItem(CK) || 'null'); } catch (e) { cached = null; }
+    /* おかしな値（読み込みの失敗など）は使いません */
+    var sane = function (r) { return typeof r === 'number' && r > 30 && r < 1000; };
+    if (cached && sane(cached.r) && Date.now() - cached.f < 6 * 3600 * 1000) {
+      useLive(cached.r, cached.t);
+    } else if (FX.liveUrl && window.fetch) {
+      fetch(FX.liveUrl)
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var r = d && d.result === 'success' && d.rates ? Number(d.rates.VND) : 0;
+          if (!sane(r)) { fallback(); return; }
+          try { window.localStorage.setItem(CK, JSON.stringify({ r: r, t: d.time_last_update_unix, f: Date.now() })); } catch (e) { /* 覚えられなくても構いません */ }
+          useLive(r, d.time_last_update_unix);
+        })
+        .catch(fallback);
+    } else {
+      fallback();
+    }
   }
 })();

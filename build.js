@@ -384,7 +384,13 @@ function main() {
         messengers: { length: mlist.length, list: mlist },
         isVi: L === 'vi', isJa: L === 'ja', isEn: L === 'en',
         year: THIS_YEAR,
-        jsText: safeJSON(Object.assign({}, t.contact.form, { playVideo: t.common.playVideo }))
+        jsText: safeJSON(Object.assign({}, t.contact.form, { playVideo: t.common.playVideo, fx: t.fx || {}, vndPrefix: t.props.vndPrefix })),
+        /* 為替の計算機とドン表示に使う値。rate は控えの値で、ページを開いたときに liveUrl の最新の値に置き換えます */
+        fxJson: safeJSON(rate ? {
+          rate, asOf: settings.exchange.asOf || '',
+          liveUrl: settings.exchange.liveUrl || '',
+          provider: settings.exchange.provider || '', providerUrl: settings.exchange.providerUrl || ''
+        } : null)
       }, extra || {});
     };
 
@@ -501,6 +507,8 @@ function main() {
       };
       extra.noindex = !INDEX;
       const data = common(root, pg.key, pg.file, canonical, extra);
+      /* 円とドンの計算機（レートが無いときは出しません） */
+      data.fxHtml = rate ? render('partials/fx.html', data) : '';
       data.body = render('pages/' + pg.file, data);
       fs.writeFileSync(path.join(langDir, pg.file), render('layout.html', data), 'utf8');
       pageCount++;
@@ -541,7 +549,7 @@ function main() {
         telHref: '+81' + settings.company.tel.replace(/^0/, '').replace(/-/g, ''),
         partner: settings.partner || {}, formEndpoint: settings.form.endpoint, year: THIS_YEAR,
         langLinks: LANGS.map(code => ({ code, short: T[code].meta.langShort, name: T[code].meta.langName, href: basePath + code + '/index.html', current: code === L })),
-        navItems: [], footerItems: [], jsText: '{}' });
+        navItems: [], footerItems: [], jsText: '{}', fxJson: 'null' });
     data.body = render('pages/404.html', data);
     fs.writeFileSync(path.join(DOCS, '404.html'), render('layout.html', data), 'utf8');
   }

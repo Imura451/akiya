@@ -9,7 +9,7 @@
       {{#p.tagList}}<span class="ptag">{{label}}</span>{{/p.tagList}}
     </p>
     <h1 class="h1">{{p.city}}</h1>
-    <p class="price-lg">{{p.priceText}}{{#p.vndText}}<small>{{p.vndText}}</small>{{/p.vndText}}</p>
+    <p class="price-lg">{{p.priceText}}{{#p.vndText}}<small data-jpy="{{p.price}}">{{p.vndText}}</small>{{/p.vndText}}</p>
   </div>
 </section>
 
@@ -60,7 +60,7 @@
         <tbody>
           {{#p.typeLabel}}<tr><th>{{t.props.labels.type}}</th><td>{{p.typeLabel}}</td></tr>{{/p.typeLabel}}
           <tr><th>{{t.props.labels.city}}</th><td>{{p.city}}</td></tr>
-          <tr><th>{{t.props.labels.price}}</th><td>{{p.priceText}}{{#p.vndText}}<br><small>{{p.vndText}}</small>{{/p.vndText}}</td></tr>
+          <tr><th>{{t.props.labels.price}}</th><td>{{p.priceText}}{{#p.vndText}}<br><small data-jpy="{{p.price}}">{{p.vndText}}</small>{{/p.vndText}}</td></tr>
           {{#p.landText}}<tr><th>{{t.props.labels.land}}</th><td>{{p.landText}}</td></tr>{{/p.landText}}
           {{#p.buildingText}}<tr><th>{{t.props.labels.building}}</th><td>{{p.buildingText}}</td></tr>{{/p.buildingText}}
           {{#p.builtText}}<tr><th>{{t.props.labels.built}}</th><td>{{p.builtText}}</td></tr>{{/p.builtText}}

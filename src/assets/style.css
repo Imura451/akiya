@@ -259,6 +259,32 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* 物件一覧のタブの下の入口 */
 .gtabs__vh{margin:-6px 0 18px;font-size:14.5px}
 .gtabs__vh a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* ---------- 円とベトナムドンの計算機 ---------- */
+.fx{margin-top:40px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:var(--radius);padding:20px 18px}
+@media(min-width:720px){.fx{padding:24px 26px}}
+.fx__h{font-size:clamp(19px,4vw,22px);margin-bottom:4px}
+.fx__lead{color:var(--muted);font-size:14.5px;margin-bottom:14px}
+.fx__row{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:end}
+@media(min-width:720px){.fx__row{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px}}
+.fx__f{display:block;min-width:0}
+.fx__lb{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+.fx__box{display:flex;align-items:center;border:1px solid #BDBDBD;border-radius:8px;background:#fff;overflow:hidden}
+.fx__box:focus-within{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.fx__box input{flex:1;min-width:0;width:100%;border:0;outline:0;font-family:inherit;font-size:22px;font-weight:700;padding:10px 12px;color:var(--ink);text-align:right;background:transparent}
+.fx__box b{flex:none;padding:0 14px 0 4px;font-size:15px;color:var(--muted)}
+.fx__eq{text-align:center;font-size:22px;color:var(--red);font-weight:700;line-height:1}
+@media(max-width:719px){.fx__eq{transform:rotate(90deg)}}
+@media(min-width:720px){.fx__eq{padding-bottom:12px}}
+.fx__words{min-height:1.75em;margin:12px 0 0;font-weight:700;font-size:16px}
+.fx__chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
+.fx__chipslb{font-size:12.5px;color:var(--muted);margin-right:4px}
+.fx__chip{font-family:inherit;font-size:13.5px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.fx__chip:hover{border-color:var(--ink)}
+.fx__rate{margin:16px 0 0;font-size:14.5px}
+.fx__src{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.fx__src a{color:var(--muted)}
+.fx__note{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+
 /* ---------- 3つの安心 ---------- */
 .points{display:grid;gap:16px}
 @media(min-width:880px){.points{grid-template-columns:repeat(3,1fr)}}
