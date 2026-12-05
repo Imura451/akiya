@@ -304,7 +304,8 @@ function main() {
   const GRADES = ['neo', 'easy', 're'];
   for (const p of props) {
     if (p.grade && GRADES.indexOf(p.grade) < 0) warn(`${p.id}: 区分「${p.grade}」は決めた言葉にありません。${GRADES.join(' / ')} のどれかにしてください`);
-    if (!p.grade && !p.sample) warn(`${p.id}: 区分（grade）がありません。neo（Neokiya）/ easy（Easykiya）/ re（Rekiya）のどれかを書いてください`);
+    /* 土地（建物なし）は3つの区分の外に置くので、区分がなくてもかまいません */
+    if (!p.grade && !p.sample && p.type !== 'land') warn(`${p.id}: 区分（grade）がありません。neo（Neokiya）/ easy（Easykiya）/ re（Rekiya）のどれかを書いてください`);
     if (!p.type) warn(`${p.id}: 種別（type）がありません。${TYPES.join(' / ')} のどれかを書いてください`);
     else if (TYPES.indexOf(p.type) < 0) warn(`${p.id}: 種別「${p.type}」は決めた言葉にありません。${TYPES.join(' / ')} のどれかにしてください`);
     for (const g of (p.tags || [])) {

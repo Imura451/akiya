@@ -1,5 +1,58 @@
 [
   {
+    "id": "iga-kibougaoka",
+    "published": true,
+    "type": "land",
+    "tags": [],
+    "city": {
+      "ja": "三重県伊賀市",
+      "vi": "Thành phố Iga, tỉnh Mie",
+      "en": "Iga City, Mie"
+    },
+    "area": "mie",
+    "price": 10000,
+    "priceOnRequest": false,
+    "externalUrl": {
+      "ja": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/iga-kibougaoka/",
+      "vi": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/iga-kibougaoka/",
+      "en": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/iga-kibougaoka/en/"
+    },
+    "landArea": 213,
+    "buildingArea": null,
+    "builtYear": null,
+    "layout": "",
+    "structure": "",
+    "station": {
+      "ja": "JR関西本線「新堂」駅 車で約11分",
+      "vi": "Khoảng 11 phút đi ô tô từ ga Shindo (tuyến JR Kansai)",
+      "en": "About 11 min by car from Shindo Station (JR Kansai Line)"
+    },
+    "yieldPercent": null,
+    "yieldBasis": "",
+    "status": {
+      "ja": "更地（草と木が伸びています。地目は雑種地）",
+      "vi": "Đất trống (cỏ và cây mọc um tùm; loại đất: đất tạp)",
+      "en": "Vacant lot (overgrown; registered as miscellaneous land)"
+    },
+    "rebuild": {
+      "ja": "要確認（接道は調査中）",
+      "vi": "Cần xác nhận (đang kiểm tra tiếp giáp đường)",
+      "en": "To be confirmed (road access under investigation)"
+    },
+    "comment": {
+      "ja": "建物のない213㎡の土地です。家を建てられるかどうかは、接道の調査と地目の確認が済んでから分かります。写真と詳しい情報は、物件情報のページでご覧いただけます。",
+      "vi": "Khu đất trống 213㎡, không có nhà. Có xây nhà được hay không sẽ biết sau khi kiểm tra tiếp giáp đường và loại đất. Xem ảnh và thông tin chi tiết tại trang thông tin bất động sản.",
+      "en": "A 213㎡ plot with no building. Whether a house can be built will be known once road access and the land category have been checked. Photos and full details are on the property information page."
+    },
+    "photos": [
+      "01.jpg"
+    ],
+    "photoCount": 4,
+    "mapQuery": "三重県伊賀市希望ケ丘西",
+    "videoTalk": "",
+    "videoVisit": ""
+  },
+  {
     "id": "tsu-misato",
     "published": true,
     "grade": "easy",
