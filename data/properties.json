@@ -1,5 +1,63 @@
 [
   {
+    "id": "tsu-misato",
+    "published": true,
+    "grade": "easy",
+    "type": "house",
+    "tags": [],
+    "city": {
+      "ja": "三重県津市",
+      "vi": "Thành phố Tsu, tỉnh Mie",
+      "en": "Tsu City, Mie"
+    },
+    "area": "mie",
+    "price": 980000,
+    "priceOnRequest": false,
+    "externalUrl": {
+      "ja": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/tsu-misato/",
+      "vi": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/tsu-misato/",
+      "en": "https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/tsu-misato/en/"
+    },
+    "landArea": 986.17,
+    "buildingArea": 158.01,
+    "builtYear": 1926,
+    "layout": "",
+    "structure": {
+      "ja": "木造2階建て",
+      "vi": "Nhà gỗ 2 tầng",
+      "en": "Two-storey wooden house"
+    },
+    "station": {
+      "ja": "JR名松線「一志」駅 車で約25分",
+      "vi": "Khoảng 25 phút đi ô tô từ ga Ichishi (tuyến JR Meisho)",
+      "en": "About 25 min by car from Ichishi Station (JR Meisho Line)"
+    },
+    "yieldPercent": null,
+    "yieldBasis": "",
+    "status": {
+      "ja": "空き家（室内に残置物あり。建物は未登記）",
+      "vi": "Nhà trống (còn đồ đạc cũ bên trong; nhà chưa đăng ký)",
+      "en": "Vacant (items left inside; building unregistered)"
+    },
+    "rebuild": {
+      "ja": "要確認（接道は調査中）",
+      "vi": "Cần xác nhận (đang kiểm tra tiếp giáp đường)",
+      "en": "To be confirmed (road access under investigation)"
+    },
+    "comment": {
+      "ja": "土地986.17㎡の広い敷地に建つ2階建てです。駐車場は2台以上。写真と詳しい情報は、物件情報のページでご覧いただけます。",
+      "vi": "Nhà 2 tầng trên khu đất rộng 986.17㎡, đậu được từ 2 ô tô. Xem ảnh và thông tin chi tiết tại trang thông tin bất động sản.",
+      "en": "A two-storey house on a spacious 986.17㎡ plot, with parking for 2+ cars. Photos and full details are on the property information page."
+    },
+    "photos": [
+      "01.jpg"
+    ],
+    "photoCount": 10,
+    "mapQuery": "三重県津市美里町南長野",
+    "videoTalk": "",
+    "videoVisit": ""
+  },
+  {
     "id": "suzuka-jike",
     "published": true,
     "grade": "re",
