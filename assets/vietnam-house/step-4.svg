@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="Vietnam House">
+  <!-- 04 ベトナムハウスを建てる（手書きの図の、平らな屋根の家） -->
+  <g fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="26" y="22" width="44" height="38" fill="#fff"/>
+    <rect x="32" y="31" width="13" height="11"/>
+    <line x1="38.5" y1="31" x2="38.5" y2="42" stroke-width="1.6"/>
+    <rect x="53" y="35" width="10" height="25"/>
+    <line x1="12" y1="60" x2="84" y2="60"/>
+  </g>
+  <rect x="22" y="17" width="52" height="5" fill="#E30613"/>
+  <circle cx="60.5" cy="48" r="1.4" fill="#1A1A1A"/>
+</svg>

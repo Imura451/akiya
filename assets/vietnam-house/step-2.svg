@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="old house">
+  <!-- 02 古い家を買う -->
+  <g fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="28" y="32" width="36" height="28" fill="#fff"/>
+    <polyline points="22,35 46,12 70,35"/>
+    <rect x="35" y="39" width="9" height="8"/>
+    <rect x="50" y="44" width="8" height="16"/>
+    <polyline points="31,52 34,48 32,45" stroke-width="1.6"/>
+    <polyline points="60,36 57,40 59,42" stroke-width="1.6"/>
+    <line x1="12" y1="60" x2="84" y2="60"/>
+  </g>
+  <!-- 値札 -->
+  <g transform="rotate(18 76 20)">
+    <rect x="68" y="12" width="17" height="13" rx="2" fill="#E30613"/>
+    <circle cx="71.5" cy="18.5" r="1.8" fill="#fff"/>
+  </g>
+</svg>

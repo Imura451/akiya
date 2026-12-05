@@ -1,0 +1,115 @@
+<!-- ============================ ベトナムハウス（建て替えのプラン） ============================
+     文言は lang/*.json の vhouse、絵は assets/vietnam-house/ にあります。
+     写真ができたら、イメージ図（house-a.svg など）を差し替えてください -->
+
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow">{{t.vhouse.eyebrow}}</p>
+    <h1 class="h1">{{t.vhouse.title}}</h1>
+    <p class="lead vh-lead">{{t.vhouse.lead}}</p>
+  </div>
+</section>
+
+<!-- 流れ（トップページの図と同じもの） -->
+<section class="sec sec--tint" id="flow">
+  <div class="wrap">
+    <h2 class="h2">{{t.vhouse.flowTitle}}</h2>
+    <p class="lead">{{t.vhouse.flowLead}}</p>
+    <ol class="vflow">
+      {{#vhSteps}}
+      <li class="vstep{{#last}} vstep--last{{/last}}">
+        <img class="vstep__ic" src="{{icon}}" width="96" height="72" alt="">
+        <div class="vstep__hd">
+          <p class="vstep__no">{{no}}</p>
+          <h3 class="vstep__t">{{title}}</h3>
+          <p class="vstep__sub">{{sub}}</p>
+          {{#exits.length}}<p class="vexits">{{#exits}}<span class="vexit">{{.}}</span>{{/exits}}</p>{{/exits.length}}
+        </div>
+        <p class="vstep__role"><b>{{t.vhouse.roleLabel}}</b>{{role}}</p>
+      </li>
+      {{/vhSteps}}
+    </ol>
+  </div>
+</section>
+
+<!-- なぜ建て直すのか -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <h2 class="h2">{{t.vhouse.whyTitle}}</h2>
+    <div class="points">
+      {{#t.vhouse.why}}
+      <article class="point">
+        <p class="point__no">{{no}}</p>
+        <h3>{{title}}</h3>
+        <p>{{text}}</p>
+      </article>
+      {{/t.vhouse.why}}
+    </div>
+  </div>
+</section>
+
+<!-- どんな家か（いまはイメージ図） -->
+<section class="sec sec--tint" id="images">
+  <div class="wrap">
+    <h2 class="h2">{{t.vhouse.imagesTitle}}</h2>
+    <p class="lead">{{t.vhouse.imagesLead}}</p>
+    <div class="vimgs">
+      {{#vhImages}}
+      <figure class="vimg">
+        {{#src}}<img src="{{src}}" width="480" height="300" alt="{{title}}" loading="lazy">{{/src}}
+        <figcaption><b>{{title}}</b>{{text}}</figcaption>
+      </figure>
+      {{/vhImages}}
+    </div>
+    <p class="note">※ {{t.vhouse.imagesNote}}</p>
+
+    <div class="vpanel">
+      <div class="vpanel__fig"><img src="{{vhPanel}}" width="480" height="240" alt="{{t.vhouse.panelName}}" loading="lazy"></div>
+      <div class="vpanel__body">
+        <h3 class="h3">{{t.vhouse.panelTitle}}</h3>
+        <p>{{t.vhouse.panelText}}</p>
+        <p class="vpanel__name">{{t.vhouse.panelName}}</p>
+        <ol class="vparts">
+          {{#vhPanelParts}}<li><span class="vparts__n" aria-hidden="true">{{n}}</span>{{text}}</li>{{/vhPanelParts}}
+        </ol>
+        <p class="note">※ {{t.vhouse.panelNote}}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 建てる前に確かめること -->
+<section class="sec" id="check">
+  <div class="wrap narrow">
+    <h2 class="h2">{{t.vhouse.checkTitle}}</h2>
+    <p class="lead">{{t.vhouse.checkLead}}</p>
+    <dl class="rows">
+      {{#t.vhouse.checks}}<div class="rows__r"><dt>{{name}}</dt><dd>{{text}}</dd></div>
+      {{/t.vhouse.checks}}
+    </dl>
+    <p class="note">※ {{t.vhouse.checkNote}}</p>
+
+    <div class="box mt">
+      <p>{{t.vhouse.rekiyaText}}</p>
+      <p><a class="btn btn--ghost" href="{{root}}{{lang}}/properties.html#re">{{t.vhouse.rekiyaBtn}}</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 費用 -->
+<section class="sec sec--tint" id="costs">
+  <div class="wrap narrow">
+    <h2 class="h2">{{t.vhouse.costTitle}}</h2>
+    <dl class="rows">
+      {{#t.vhouse.costs}}<div class="rows__r"><dt>{{name}}</dt><dd>{{text}}</dd></div>
+      {{/t.vhouse.costs}}
+    </dl>
+    <p class="note">※ {{t.vhouse.costNote}}</p>
+
+    <p class="center mt">
+      <a class="btn btn--cta" href="{{root}}{{lang}}/contact.html">
+        {{t.common.ctaConsult}}<small>{{t.common.ctaConsultSub}}</small>
+      </a>
+    </p>
+  </div>
+</section>

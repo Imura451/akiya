@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-label="サンドイッチパネルのしくみ">
+  <!-- サンドイッチパネルの断面。番号は、ページの説明（1 表の鉄板／2 断熱材／3 裏の鉄板）と対応 -->
+  <defs>
+    <pattern id="foam" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFFFFF"/>
+      <circle cx="3" cy="3" r="1.6" fill="#E0E0E0"/><circle cx="8" cy="7" r="1.2" fill="#E0E0E0"/>
+    </pattern>
+  </defs>
+  <!-- 上の面 -->
+  <polygon points="80,110 380,110 440,60 140,60" fill="#D6D6D6" stroke="#9E9E9E" stroke-width="1.5" stroke-linejoin="round"/>
+  <g stroke="#9E9E9E" stroke-width="1.5">
+    <line x1="150" y1="102" x2="210" y2="52"/><line x1="174" y1="102" x2="234" y2="52"/>
+    <line x1="250" y1="102" x2="310" y2="52"/><line x1="274" y1="102" x2="334" y2="52"/>
+  </g>
+  <!-- 正面（断面） -->
+  <rect x="80" y="110" width="300" height="9" fill="#BDBDBD" stroke="#9E9E9E" stroke-width="1.5"/>
+  <rect x="80" y="119" width="300" height="62" fill="url(#foam)" stroke="#9E9E9E" stroke-width="1.5"/>
+  <rect x="80" y="181" width="300" height="9" fill="#BDBDBD" stroke="#9E9E9E" stroke-width="1.5"/>
+  <!-- 山（リブ） -->
+  <polygon points="143,110 150,100 174,100 181,110" fill="#BDBDBD" stroke="#9E9E9E" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="243,110 250,100 274,100 281,110" fill="#BDBDBD" stroke="#9E9E9E" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- 右の面 -->
+  <polygon points="380,110 440,60 440,69 380,119" fill="#A8A8A8"/>
+  <polygon points="380,119 440,69 440,131 380,181" fill="#EEEEEE" stroke="#9E9E9E" stroke-width="1"/>
+  <polygon points="380,181 440,131 440,140 380,190" fill="#A8A8A8"/>
+  <!-- 番号 -->
+  <g stroke="#1A1A1A" stroke-width="1.5">
+    <line x1="44" y1="114" x2="80" y2="114"/><line x1="44" y1="150" x2="80" y2="150"/><line x1="44" y1="186" x2="80" y2="186"/>
+  </g>
+  <g fill="#E30613"><circle cx="32" cy="114" r="13"/><circle cx="32" cy="150" r="13"/><circle cx="32" cy="186" r="13"/></g>
+  <g fill="#FFFFFF" font-family="Noto Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="32" y="119.5">1</text><text x="32" y="155.5">2</text><text x="32" y="191.5">3</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="land and Vietnam House">
+  <!-- 05 土地＋ベトナムハウス（境界の杭と、草の生えた土地） -->
+  <g fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="48" y="30" width="32" height="30" fill="#fff"/>
+    <rect x="53" y="37" width="10" height="8"/>
+    <rect x="68" y="41" width="7" height="19"/>
+    <line x1="6" y1="60" x2="90" y2="60"/>
+    <polyline points="16,60 18,53 20,60" stroke-width="1.8"/>
+    <polyline points="26,60 28,55 30,60" stroke-width="1.8"/>
+    <polyline points="36,60 38,52 40,60" stroke-width="1.8"/>
+  </g>
+  <rect x="45" y="26" width="38" height="4" fill="#E30613"/>
+  <!-- 境界の杭 -->
+  <rect x="8" y="48" width="4" height="12" fill="#E30613"/>
+  <rect x="86" y="48" width="4" height="12" fill="#E30613"/>
+</svg>

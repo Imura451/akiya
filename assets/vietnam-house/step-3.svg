@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="demolition">
+  <!-- 03 解体工事・整地（小さなショベルカー） -->
+  <g stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="12" y="50" width="38" height="10" rx="5" fill="#fff"/>
+    <rect x="16" y="36" width="30" height="14" fill="#E30613"/>
+    <rect x="32" y="24" width="14" height="12" fill="#fff"/>
+    <polyline points="46,40 62,20 76,36" fill="none"/>
+    <path d="M76 36 L84 38 L80 48 Z" fill="#1A1A1A"/>
+    <line x1="6" y1="60" x2="90" y2="60" fill="none"/>
+  </g>
+  <rect x="35" y="27" width="8" height="6" fill="#E0E0E0"/>
+  <!-- がれき -->
+  <polygon points="70,60 74,53 79,56 82,51 88,60" fill="#BDBDBD" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

@@ -16,7 +16,8 @@
     "services": "Danh sách dịch vụ của Người Quản Lý Nhà. Chúng tôi hỗ trợ từ tìm nhà, mua, quản lý đến bán.",
     "properties": "Danh sách bất động sản đầu tư tại Nhật Bản. Ngoài nhà cũ, chúng tôi còn có căn hộ, đất, mặt bằng kinh doanh, nhà kho và văn phòng. Có thể lọc theo loại hình, khu vực, giá và lợi suất.",
     "about": "Giới thiệu người vận hành: Imura và Huong. Người quản lý có thể nhìn thấy mặt sẽ trông coi ngôi nhà của bạn tại Nhật Bản.",
-    "contact": "Tư vấn bằng tiếng Việt, tiếng Nhật và tiếng Anh. Tư vấn miễn phí."
+    "contact": "Tư vấn bằng tiếng Việt, tiếng Nhật và tiếng Anh. Tư vấn miễn phí.",
+    "vhouse": "Phá dỡ nhà cũ, xây \"Vietnam House\" theo mẫu nhà lắp ghép của Việt Nam, rồi bán hoặc cho thuê. Phương án xây lại do Người Quản Lý Nhà đề xuất, cùng vai trò của chúng tôi ở từng bước."
   },
   "nav": {
     "home": "Trang chủ",
@@ -26,7 +27,8 @@
     "about": "Về chúng tôi",
     "contact": "Tư vấn",
     "menu": "Menu",
-    "lang": "Ngôn ngữ"
+    "lang": "Ngôn ngữ",
+    "vhouse": "Vietnam House"
   },
   "common": {
     "ctaProperties": "Xem nhà",
@@ -242,6 +244,154 @@
     ],
     "partnerTitle": "Về hoạt động môi giới bất động sản",
     "partnerText": "Việc môi giới mua bán và cho thuê bất động sản do công ty môi giới được cấp phép là đối tác của chúng tôi thực hiện. Chúng tôi đảm nhận vai trò đầu mối tư vấn và điều phối thủ tục."
+  },
+  "vhouse": {
+    "name": "Vietnam House",
+    "eyebrow": "Phương án xây lại",
+    "title": "Xây lại nhà cũ thành Vietnam House.",
+    "lead": "Nhà cũ mà sửa thì tốn kém, vậy hãy phá dỡ và xây lại. Chúng tôi xây \"Vietnam House\" theo mẫu nhà lắp ghép thường thấy ở Việt Nam. Sau đó, bạn có thể bán cả đất và nhà, hoặc cho thuê để nhận tiền thuê.",
+    "flowTitle": "Quy trình xây lại nhà cũ thành Vietnam House",
+    "flowLead": "Từ lúc mua nhà đến khi bán hoặc cho thuê. Ở mỗi bước, chúng tôi đều làm việc thay bạn tại Nhật Bản.",
+    "roleLabel": "Vai trò của chúng tôi",
+    "steps": [
+      {
+        "no": "01",
+        "title": "Bạn ở Việt Nam",
+        "sub": "Tư vấn bằng tiếng Việt",
+        "role": "Chúng tôi hỏi về ngân sách và mong muốn bán hay cho thuê, rồi tìm nhà phù hợp."
+      },
+      {
+        "no": "02",
+        "title": "Mua nhà cũ",
+        "sub": "Nhà phù hợp để xây lại",
+        "role": "Trước khi mua, chúng tôi kiểm tra mảnh đất có được xây lại hay không (ví dụ: cách tiếp giáp với đường)."
+      },
+      {
+        "no": "03",
+        "title": "Phá dỡ · San lấp mặt bằng",
+        "sub": "Phá nhà cũ, đưa về đất trống",
+        "role": "Chúng tôi lấy báo giá từ các đơn vị phá dỡ và gửi ảnh tình hình thi công cho bạn."
+      },
+      {
+        "no": "04",
+        "title": "Xây Vietnam House",
+        "sub": "Nhà lắp ghép",
+        "role": "Trước khi xây, chúng tôi cùng kiến trúc sư và chính quyền địa phương xác nhận ngôi nhà có phù hợp với luật Nhật Bản không. Chúng tôi cũng báo cáo tiến độ thi công."
+      },
+      {
+        "no": "05",
+        "title": "Đất + Vietnam House",
+        "sub": "Bán hoặc cho thuê",
+        "role": "Việc môi giới bán và cho thuê do công ty môi giới được cấp phép là đối tác thực hiện, chúng tôi là đầu mối liên lạc. Nếu cho thuê, chúng tôi đảm nhận việc quản lý sau khi có người thuê.",
+        "exits": [
+          "Bán",
+          "Cho thuê"
+        ]
+      }
+    ],
+    "more": "Xem chi tiết về Vietnam House",
+    "whyTitle": "Xây lại thay vì sửa chữa",
+    "why": [
+      {
+        "no": "01",
+        "title": "Cho những ngôi nhà khó ước tính chi phí sửa",
+        "text": "Với nhà cũ bị dột hoặc nghiêng, khi bắt đầu sửa có thể phát hiện thêm hư hỏng khác và chi phí tăng lên. Nếu phá dỡ và xây lại, việc lập dự toán chi phí sẽ dễ dàng hơn."
+      },
+      {
+        "no": "02",
+        "title": "Ngôi nhà dễ hình dung",
+        "text": "Chúng tôi lấy mẫu từ nhà lắp ghép thường thấy ở Việt Nam. Với bạn ở Việt Nam, đây là ngôi nhà dễ hình dung khi hoàn thành."
+      },
+      {
+        "no": "03",
+        "title": "Có hai lối ra",
+        "text": "Sau khi xây, bạn có thể bán cả đất và nhà, hoặc cho thuê để nhận tiền thuê. Có thể lựa chọn tùy theo tình hình lúc đó."
+      }
+    ],
+    "imagesTitle": "Ngôi nhà như thế nào",
+    "imagesLead": "Hình dáng, diện tích và màu sắc sẽ được quyết định sau khi trao đổi, phù hợp với điều kiện đất và ngân sách của bạn.",
+    "images": [
+      {
+        "title": "Nhà một tầng mái dốc hai bên",
+        "text": "Tường bằng tấm panel, phía trên là mái tam giác."
+      },
+      {
+        "title": "Ngôi nhà nhỏ mái chữ A",
+        "text": "Ví dụ ngôi nhà nhỏ có mặt trước là cửa kính lớn."
+      },
+      {
+        "title": "Tường ngoài vân gỗ",
+        "text": "Ví dụ dùng tấm panel vân gỗ để tạo cảm giác ấm áp."
+      }
+    ],
+    "imagesNote": "Tất cả đều là hình minh họa. Ảnh thực tế đang được chuẩn bị.",
+    "panelTitle": "Cấu tạo của nhà lắp ghép",
+    "panelText": "Nhiều ngôi nhà lắp ghép ở Việt Nam dùng tấm panel sandwich cho tường và mái. Vì các tấm được sản xuất tại nhà máy rồi lắp ráp tại chỗ, thời gian thi công thường ngắn hơn so với xây từ đầu.",
+    "panelName": "Tấm panel sandwich (lớp cách nhiệt kẹp giữa hai tấm thép)",
+    "panelParts": [
+      "Tấm thép mặt ngoài",
+      "Lớp cách nhiệt (vật liệu hạn chế truyền nhiệt)",
+      "Tấm thép mặt trong"
+    ],
+    "panelNote": "Khi xây tại Nhật Bản, cần chọn vật liệu và cách thi công phù hợp với luật và tiêu chuẩn của Nhật Bản. Việc dùng vật liệu nào sẽ được quyết định sau khi xác nhận với kiến trúc sư.",
+    "checkTitle": "Những điều cần kiểm tra trước khi xây",
+    "checkLead": "Sau khi phá dỡ nhà cũ, không phải mảnh đất nào cũng được xây nhà mới. Trước khi mua, chúng tôi kiểm tra những điều sau.",
+    "checks": [
+      {
+        "name": "Đất có được xây lại không",
+        "text": "Đất xây nhà cần tiếp giáp với con đường có độ rộng nhất định, theo một chiều dài nhất định. Nếu không đáp ứng, có thể không được xây lại sau khi phá dỡ."
+      },
+      {
+        "name": "Xác nhận xây dựng",
+        "text": "Thủ tục để cơ quan có thẩm quyền kiểm tra bản vẽ có phù hợp với luật hay không, trước khi xây."
+      },
+      {
+        "name": "Quy định phòng cháy",
+        "text": "Tùy khu vực, có quy định như phải dùng vật liệu khó cháy."
+      },
+      {
+        "name": "Tiêu chuẩn vật liệu",
+        "text": "Nếu dùng vật liệu sản xuất ở nước ngoài, cần kiểm tra xem có đạt tiêu chuẩn của Nhật Bản không."
+      },
+      {
+        "name": "Điều kiện phá dỡ",
+        "text": "Chi phí phá dỡ thay đổi tùy kích thước ngôi nhà và việc có amiăng hay không (loại sợi có hại cho sức khỏe, từng được dùng trong vật liệu xây dựng cũ)."
+      }
+    ],
+    "checkNote": "Quy định có thể thay đổi. Vui lòng xác nhận thông tin mới nhất với chính quyền địa phương và kiến trúc sư.",
+    "rekiyaText": "\"Rekiya\" trong danh sách nhà là những ngôi nhà có thể tăng giá trị nhờ sửa chữa hoặc xây lại. Tuy nhiên, không phải nhà Rekiya nào cũng xây lại được. Chúng tôi kiểm tra và hướng dẫn cho từng căn.",
+    "rekiyaBtn": "Xem nhà Rekiya",
+    "rekiyaLink": "Phương án xây lại nhà Rekiya: \"Vietnam House\"",
+    "costTitle": "Các khoản chi phí",
+    "costs": [
+      {
+        "name": "Mua nhà",
+        "text": "Tiền nhà cũ và đất, phí môi giới, phí đăng ký, v.v."
+      },
+      {
+        "name": "Phá dỡ · San lấp mặt bằng",
+        "text": "Chi phí phá nhà cũ và làm phẳng đất."
+      },
+      {
+        "name": "Thiết kế · Xác nhận xây dựng",
+        "text": "Chi phí thuê kiến trúc sư và làm thủ tục."
+      },
+      {
+        "name": "Xây Vietnam House",
+        "text": "Chi phí vật liệu và lắp ráp."
+      },
+      {
+        "name": "Đấu nối nước, điện",
+        "text": "Cần thiết tùy theo tình trạng của đất."
+      },
+      {
+        "name": "Đăng ký nhà",
+        "text": "Chi phí đăng ký ngôi nhà mới xây."
+      }
+    ],
+    "costNote": "Số tiền thay đổi nhiều tùy điều kiện đất, kích thước nhà và quy mô phá dỡ. Sau khi trao đổi, chúng tôi sẽ báo giá riêng cho từng trường hợp.",
+    "svcTitle": "Đề xuất xây lại (Vietnam House)",
+    "svcText": "Chúng tôi đề xuất toàn bộ quy trình: phá dỡ nhà cũ, xây \"Vietnam House\" theo mẫu nhà lắp ghép của Việt Nam, rồi bán hoặc cho thuê."
   },
   "props": {
     "title": "Thông tin nhà",

@@ -48,11 +48,16 @@ const PAGES = [
   { key: 'flow',       file: 'flow.html',       nav: true },
   { key: 'services',   file: 'services.html',   nav: true },
   { key: 'about',      file: 'about.html',      nav: true },
-  { key: 'contact',    file: 'contact.html',    nav: false }
+  { key: 'contact',    file: 'contact.html',    nav: false },
+  /* ベトナムハウス（建て替えのプラン）。メニューには出さず、トップの図・サービス・物件一覧からリンクします */
+  { key: 'vhouse',     file: 'vietnam-house.html', nav: false }
 ];
 /* メニューの見出しに使う文言の場所 */
 const NAV_LABEL = { index: 'home', properties: 'properties', flow: 'flow',
-                    services: 'services', about: 'about', contact: 'contact' };
+                    services: 'services', about: 'about', contact: 'contact', vhouse: 'vhouse' };
+/* ベトナムハウスの流れの絵（assets/vietnam-house/step-1.svg〜）と、イメージ図（house-a.svg〜）。
+   絵は言語によらず同じなので、文言の並び順に合わせてここで付けます */
+const VH_IMAGES = ['house-a.svg', 'house-b.svg', 'house-c.svg'];
 
 const warnings = [];
 const warn = m => warnings.push(m);
@@ -341,7 +346,10 @@ function main() {
       const navItems = PAGES.filter(p => p.nav).map(p => ({
         label: t.nav[NAV_LABEL[p.key]], href: root + L + '/' + p.file, current: p.key === pageKey
       }));
-      const footerItems = navItems.concat([{ label: t.nav.contact, href: root + L + '/contact.html' }]);
+      const footerItems = navItems.concat([
+        { label: t.nav.vhouse, href: root + L + '/vietnam-house.html' },
+        { label: t.nav.contact, href: root + L + '/contact.html' }
+      ]);
       /* トップの写真に写っている順（左から）。data/settings.json の duoLeftToRight で決めます */
       const duoOrder = list => {
         const order = settings.duoLeftToRight || [];
@@ -479,6 +487,15 @@ function main() {
         latestCards: { length: Math.min(3, props.length), html: cardsHtml(props.slice(0, 3), root) },
         cards: { length: props.length, html: cardsHtml(props, root) },
         areaOpts, typeOpts, tagOpts, priceOpts, gradeOpts,
+        vhSteps: ((t.vhouse || {}).steps || []).map((s, i) => Object.assign({}, s, {
+          icon: root + 'assets/vietnam-house/step-' + (i + 1) + '.svg',
+          last: i === t.vhouse.steps.length - 1
+        })),
+        vhImages: ((t.vhouse || {}).images || []).map((x, i) => Object.assign({}, x, {
+          src: VH_IMAGES[i] ? root + 'assets/vietnam-house/' + VH_IMAGES[i] : ''
+        })),
+        vhPanel: root + 'assets/vietnam-house/panel.svg',
+        vhPanelParts: ((t.vhouse || {}).panelParts || []).map((x, i) => ({ n: i + 1, text: x })),
         heroTitleHtml: phraseHtml(t.home.heroTitle),
         videoTitleHtml: phraseHtml(t.home.videoTitle)
       };

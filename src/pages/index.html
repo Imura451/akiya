@@ -81,6 +81,27 @@
         <b>{{t.home.diagram.home}}</b><small>{{t.home.diagram.homeSub}}</small>
       </div>
     </div>
+
+    <!-- 建て替えの流れ（井村さんの手書きの図より）。文言は lang/*.json の vhouse.steps、絵は assets/vietnam-house/ -->
+    <div class="vblock">
+      <h3 class="vblock__h">{{t.vhouse.flowTitle}}</h3>
+      <p class="vblock__lead">{{t.vhouse.flowLead}}</p>
+      <ol class="vflow">
+        {{#vhSteps}}
+        <li class="vstep{{#last}} vstep--last{{/last}}">
+          <img class="vstep__ic" src="{{icon}}" width="96" height="72" alt="">
+          <div class="vstep__hd">
+            <p class="vstep__no">{{no}}</p>
+            <h4 class="vstep__t">{{title}}</h4>
+            <p class="vstep__sub">{{sub}}</p>
+            {{#exits.length}}<p class="vexits">{{#exits}}<span class="vexit">{{.}}</span>{{/exits}}</p>{{/exits.length}}
+          </div>
+          <p class="vstep__role"><b>{{t.vhouse.roleLabel}}</b>{{role}}</p>
+        </li>
+        {{/vhSteps}}
+      </ol>
+      <p class="center vblock__more"><a class="btn btn--ghost" href="{{root}}{{lang}}/vietnam-house.html">{{t.vhouse.more}}</a></p>
+    </div>
   </div>
 </section>
 

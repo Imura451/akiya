@@ -16,7 +16,8 @@
     "services": "Services of The Akiya Caretaker, from finding a house to buying, managing and selling it.",
     "properties": "Investment properties in Japan: older detached houses, plus condominiums, land, shops, warehouses and offices. Filter by type, area, price and yield.",
     "about": "Meet Imura and Huong. Caretakers you can see will look after your house in Japan.",
-    "contact": "Consultation in Vietnamese, Japanese or English. Free of charge."
+    "contact": "Consultation in Vietnamese, Japanese or English. Free of charge.",
+    "vhouse": "Demolish an old house and build a \"Vietnam House\", modelled on Vietnamese prefab houses, then sell or rent it. The rebuild plan proposed by The Akiya Caretaker, and our role at each step."
   },
   "nav": {
     "home": "Home",
@@ -26,7 +27,8 @@
     "about": "About us",
     "contact": "Contact",
     "menu": "Menu",
-    "lang": "Language"
+    "lang": "Language",
+    "vhouse": "Vietnam House"
   },
   "common": {
     "ctaProperties": "View properties",
@@ -242,6 +244,154 @@
     ],
     "partnerTitle": "About real estate brokerage",
     "partnerText": "Brokerage for property sales and rentals is carried out by our licensed partner real estate agent. We act as your point of contact and coordinate the procedures."
+  },
+  "vhouse": {
+    "name": "Vietnam House",
+    "eyebrow": "Rebuild plan",
+    "title": "Rebuild an old house as a Vietnam House.",
+    "lead": "When an old house would be costly to repair, clear the land and build again. We build a \"Vietnam House\", modelled on the prefab houses common in Vietnam. You can then sell the land and house together, or rent it out for income.",
+    "flowTitle": "From old house to Vietnam House",
+    "flowLead": "From buying the house to selling or renting it. At every step, we act for you in Japan.",
+    "roleLabel": "Our role",
+    "steps": [
+      {
+        "no": "01",
+        "title": "You, in Vietnam",
+        "sub": "Consultation in Vietnamese",
+        "role": "We ask about your budget and whether you want to sell or rent, then look for a suitable property."
+      },
+      {
+        "no": "02",
+        "title": "Buy an old house",
+        "sub": "A property suited to rebuilding",
+        "role": "Before you buy, we check whether a new house can be built on the land (for example, how it meets the road)."
+      },
+      {
+        "no": "03",
+        "title": "Demolition and site clearing",
+        "sub": "Remove the old house",
+        "role": "We collect quotes from demolition contractors and send you photos of the work."
+      },
+      {
+        "no": "04",
+        "title": "Build the Vietnam House",
+        "sub": "A prefab house",
+        "role": "Before building, we confirm with an architect and the local government that the plan meets Japanese law. We also report on progress."
+      },
+      {
+        "no": "05",
+        "title": "Land + Vietnam House",
+        "sub": "Sell or rent",
+        "role": "Sales and rental brokerage are handled by our licensed partner agent, with us as your contact. If you rent it out, we manage the property after tenants move in.",
+        "exits": [
+          "Sell",
+          "Rent"
+        ]
+      }
+    ],
+    "more": "Learn more about the Vietnam House",
+    "whyTitle": "Rebuild instead of repair",
+    "why": [
+      {
+        "no": "01",
+        "title": "For houses whose repair costs are hard to predict",
+        "text": "With an old house that leaks or leans, more damage can turn up once repairs begin, and costs can grow. Clearing the land and rebuilding makes it easier to estimate costs in advance."
+      },
+      {
+        "no": "02",
+        "title": "A house you can picture",
+        "text": "It is modelled on the prefab houses (nhà lắp ghép) common in Vietnam, so from Vietnam you can easily picture the finished house."
+      },
+      {
+        "no": "03",
+        "title": "Two ways out",
+        "text": "Once built, you can sell the land and house together, or rent it out for income, depending on the situation at the time."
+      }
+    ],
+    "imagesTitle": "What the house looks like",
+    "imagesLead": "Shape, size and colour are decided with you, to suit the land and your budget.",
+    "images": [
+      {
+        "title": "Single-storey with a gable roof",
+        "text": "Panel walls topped with a pitched roof."
+      },
+      {
+        "title": "Small A-frame house",
+        "text": "A small house with a large glass door at the front."
+      },
+      {
+        "title": "Wood-grain exterior",
+        "text": "Wood-pattern panels for a warmer look."
+      }
+    ],
+    "imagesNote": "All images are illustrations. Photos are in preparation.",
+    "panelTitle": "How a prefab house is built",
+    "panelText": "Many prefab houses in Vietnam use sandwich panels for the walls and roof. The panels are made in a factory and assembled on site, so construction tends to be shorter than building from scratch.",
+    "panelName": "Sandwich panel (insulation between two steel sheets)",
+    "panelParts": [
+      "Outer steel sheet",
+      "Insulation (a material that slows heat transfer)",
+      "Inner steel sheet"
+    ],
+    "panelNote": "When building in Japan, materials and methods must meet Japanese law and standards. We decide which materials to use after checking with an architect.",
+    "checkTitle": "What to check before building",
+    "checkLead": "Not every plot can take a new house once the old one is demolished. Before you buy, we check the following.",
+    "checks": [
+      {
+        "name": "Can the land be rebuilt on?",
+        "text": "Land for a house must meet a road of a certain width for a certain length. If it does not, you may not be able to build after demolishing."
+      },
+      {
+        "name": "Building confirmation",
+        "text": "A procedure in which the authorities check that the plans comply with the law before construction."
+      },
+      {
+        "name": "Fire regulations",
+        "text": "Some areas require the use of fire-resistant materials, among other rules."
+      },
+      {
+        "name": "Material standards",
+        "text": "Materials made overseas must be checked against Japanese standards."
+      },
+      {
+        "name": "Demolition conditions",
+        "text": "Demolition costs depend on the size of the house and on whether asbestos (a harmful fibre used in older building materials) is present."
+      }
+    ],
+    "checkNote": "Rules can change. Please confirm the latest information with the local government and an architect.",
+    "rekiyaText": "\"Rekiya\" in our listings means houses whose value can be raised by renovating or rebuilding. However, not every Rekiya house can be rebuilt. We check each property and advise you.",
+    "rekiyaBtn": "See Rekiya listings",
+    "rekiyaLink": "A rebuild plan for Rekiya houses: the \"Vietnam House\"",
+    "costTitle": "Costs",
+    "costs": [
+      {
+        "name": "Buying the property",
+        "text": "The price of the old house and land, brokerage fee, registration costs and so on."
+      },
+      {
+        "name": "Demolition and site clearing",
+        "text": "Removing the old house and levelling the land."
+      },
+      {
+        "name": "Design and building confirmation",
+        "text": "Architect fees and procedure costs."
+      },
+      {
+        "name": "Building the Vietnam House",
+        "text": "Materials and assembly work."
+      },
+      {
+        "name": "Water and power connections",
+        "text": "Needed depending on the condition of the land."
+      },
+      {
+        "name": "Building registration",
+        "text": "Registering the newly built house."
+      }
+    ],
+    "costNote": "Amounts vary widely with the land, the size of the house and the scale of demolition. We give you an individual quote after consultation.",
+    "svcTitle": "Rebuild proposal (Vietnam House)",
+    "svcText": "We propose the whole process: demolishing the old house, building a \"Vietnam House\" modelled on Vietnamese prefab houses, and selling or renting it."
   },
   "props": {
     "title": "Properties",

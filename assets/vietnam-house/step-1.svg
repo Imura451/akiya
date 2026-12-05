@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="Viet Nam">
+  <!-- 01 ベトナムにいるあなた（手書きの図の「星の箱」） -->
+  <rect x="20" y="10" width="56" height="40" rx="3" fill="#DA251D"/>
+  <polygon points="48,17 50.94,25.95 60.36,25.98 52.76,31.55 55.64,40.52 48,35 40.36,40.52 43.24,31.55 35.64,25.98 45.06,25.95" fill="#FFCD00"/>
+  <line x1="18" y1="60" x2="78" y2="60" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="48" y1="50" x2="48" y2="60" stroke="#1A1A1A" stroke-width="2.5"/>
+</svg>
